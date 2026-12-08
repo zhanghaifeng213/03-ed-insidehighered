@@ -27,11 +27,16 @@ Every other source URL (the ~8,000 remaining articles, sub-category indexes, /fo
 
 ## Full inner-page expansion (2026-12-08, "所有内页")
 
-- Deep clone: 216 additional pages fetched (`raw/pages/deep/` + `manifest.jsonl`) covering the complete section taxonomy (122 listing pages, all 2nd-level categories), 89 article pages visible on cloned listings, and 6 finite pages (author, events archive, group subscriptions, membership, insider dashboard, newsletter form).
-- `scripts/insidehighered_extract_deep.py` → `content/deep-content.json` (sections/articles/texts/events keyed by local path) + `content/local-routes.json` (232 local paths, consumed by `linkTo()`).
-- Routes: `/news/[...slug]`, `/opinion/[...slug]`, `/podcasts/[...slug]` catch-alls (taxonomy → SectionPage, article → ArticlePage), `/author/[slug]`, `/events/archive`, `/group-subscriptions`, `/membership`, `/ihe-insider`.
-- 696 additional images localized (838 total under `public/sites/insidehighered/images/pages/`).
-- Articles remain the only partially-cloned type: the site's archive holds ~8,300 articles and grows daily; every article linked from a cloned listing page is now local, deeper archive pages still hand off to the source site.
+- Deep clone round 1: 216 pages (`raw/pages/deep/`) — complete section taxonomy (122 listings), 89 articles, 6 finite pages.
+- Deep clone round 2: 605 pages (`raw/pages/deep2/`) — 51 author pages (10 author slugs 404 on the source itself and stay external), 7 event detail pages, 7 report detail pages, 1 collection page (Student Voice 2025), 549 second-hop articles (every article referenced by a cloned page, including "More from"/"Next Story" rails).
+- `scripts/insidehighered_extract_deep2.py` merges everything into `content/deep-content.json` (164 sections / 638 articles / 3 texts / event details) and regenerates `content/local-routes.json` (836 local paths, consumed by `linkTo()`).
+- Routes: `/news/[...slug]`, `/opinion/[...slug]`, `/podcasts/[...slug]` catch-alls (taxonomy → SectionPage, article → ArticlePage), `/author/[slug]` ×41, `/events/[...slug]` ×7, `/reports/[...slug]` ×7, `/collections/[...slug]`, `/events/archive`, `/group-subscriptions`, `/membership`, `/ihe-insider`.
+- 2,115 images localized under `public/sites/insidehighered/images/pages/`.
+- Final `npm run check`: exit 0, 0 errors/warnings, **839 static pages** prerendered.
+
+## Still pointing at the source (unavoidable)
+
+- The article archive beyond the cloned set (~8,300 pages of listing pagination and tens of thousands of older articles — the /news pager alone reports 8,322 pages) and `/form/contact` + `/form/newsletter` (Piano-protected 403), plus genuinely external sites (careers, recruiters, solutions, Times Higher Education).
 
 ## Design tokens
 

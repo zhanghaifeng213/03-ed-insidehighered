@@ -50,3 +50,6 @@ temp/
 
 # Python
 __pycache__/
+
+# Scraped source archive (intermediate research data, kept locally only)
+docs/research/insidehighered/raw/

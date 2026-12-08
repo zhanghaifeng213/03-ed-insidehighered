@@ -273,7 +273,7 @@ def do_article(name, html):
 # ---------------------------------------------------------------- text pages
 
 def do_text(name, html):
-    title = attr(r"<h1[^>]*>(.*?)</h1>", html)
+    title = strip_tags(attr(r"<h1[^>]*>(.*?)</h1>", html))
     # body = node content after h1; take article region if present
     art = re.search(r"<article\b.*?</article>", html, re.S)
     region = art.group(0) if art else html
