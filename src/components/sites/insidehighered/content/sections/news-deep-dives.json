@@ -1,0 +1,198 @@
+{
+ "cards": [
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/empty-classroom-orange-gray-gettyimages-2240820258-edit-image_205_x_203.jpg?itok=qfd1M4pB",
+    "width": 305,
+    "height": 203,
+    "alt": "A color-blocked lecture hall viewed from behind the podium shows an array of empty orange seats."
+   },
+   "tags": [
+    {
+     "label": "Business",
+     "href": "https://www.insidehighered.com/news/business"
+    },
+    {
+     "label": "Mergers & Collaboration",
+     "href": "https://www.insidehighered.com/news/business/mergers-collaboration"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/business/mergers-collaboration/2026/12/02/are-there-too-many-colleges",
+   "title": "Are There Too Many Colleges?",
+   "lead": "As pressures on institutions mount, some won’t survive. But whether there are too many, or too few of the right kinds of colleges, is a more complicated question."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/good-bad-ai-influence-2-image_205_x_203.jpg?itok=iaPJbHKh",
+    "width": 305,
+    "height": 203,
+    "alt": "A photo illustration of a college professor with a good robot with a halo on his right shoulder casting blue light and a bad robot with horns on his left shoulder casting red light. "
+   },
+   "tags": [
+    {
+     "label": "Faculty",
+     "href": "https://www.insidehighered.com/news/faculty"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/faculty/2026/11/24/whats-really-fueling-higher-eds-ai-witch-hunt",
+   "title": "What’s Really Fueling Higher Ed’s AI ‘Witch Hunt’?",
+   "lead": "For decades, academe has used written work to measure a scholar’s intellectual depth and originality. But now that machines can mimic good human writing, all bets are off."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/student-library-laptop-gettyimages-2187877065-edit-image_205_x_203.jpg?itok=dHZVuukb",
+    "width": 305,
+    "height": 203,
+    "alt": "A color blocked image of a student, in orange, on a laptop in library researching for school."
+   },
+   "tags": [
+    {
+     "label": "Student Success",
+     "href": "https://www.insidehighered.com/news/student-success"
+    },
+    {
+     "label": "Academic Life",
+     "href": "https://www.insidehighered.com/news/student-success/academic-life"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/student-success/academic-life/2026/11/17/ai-changing-college-old-challenges-persist",
+   "title": "As AI Changes How Students Approach College, Old Challenges Persist",
+   "lead": "The student experience is in transition, but unmet financial needs and mental health continue to limit students’ success, according to new Student Voice data."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/college-and-university-student-success-admin-2026-image_205_x_203.jpg?itok=EsZQBeCc",
+    "width": 305,
+    "height": 203,
+    "alt": "A photo illustration collage featuring the cover of the Inside Higher Ed 2026 Survey of College and University Student Success Administrators, stacks of money, a professor teaching to a crowded room, a robot and human shaking hands, a person working on a tablet and two people working at a computer."
+   },
+   "tags": [
+    {
+     "label": "Student Success",
+     "href": "https://www.insidehighered.com/news/student-success"
+    },
+    {
+     "label": "Academic Life",
+     "href": "https://www.insidehighered.com/news/student-success/academic-life"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/student-success/academic-life/2026/11/12/priority-student-success-challenge-capacity",
+   "title": "Student Success Is the Priority. Capacity Is the Challenge.",
+   "lead": "Our new survey finds that student success leaders are more confident in the undergraduate education their institution provides than in its ability to address persistent barriers—even as they see promise in AI."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/homecoming-feature-two-image-image_205_x_203.png?itok=OX3mme7O",
+    "width": 305,
+    "height": 203,
+    "alt": "Two images are stacked vertically, one from Clark Atlanta University 1997–98 homecoming, the other from Morgan State University Homecoming Day 2026. "
+   },
+   "tags": [
+    {
+     "label": "Institutions",
+     "href": "https://www.insidehighered.com/news/institutions"
+    },
+    {
+     "label": "Minority-Serving Institutions",
+     "href": "https://www.insidehighered.com/news/institutions/minority-serving-institutions"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/institutions/minority-serving-institutions/2026/11/09/big-business-hbcu-homecomings",
+   "title": "The Big Business of HBCU Homecomings",
+   "lead": "Historically Black colleges and universities spend millions putting on weeklong homecoming celebrations each year, fostering connection with alumni and, in some cases, making back the cost in donations alone."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/faculty-survey-2026-image_205_x_203.png?itok=xvzR38hr",
+    "width": 305,
+    "height": 203,
+    "alt": "A photo illustration featuring a feuding blue donkey and red elephant, a person raising a bullhorn in their hand, a robot and a person shaking hands and a tired looking professional with their hand on their head."
+   },
+   "tags": [
+    {
+     "label": "Faculty",
+     "href": "https://www.insidehighered.com/news/faculty"
+    },
+    {
+     "label": "Academic Freedom",
+     "href": "https://www.insidehighered.com/news/faculty/academic-freedom"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/faculty/academic-freedom/2026/11/02/faculty-report-self-censoring-dei-politics",
+   "title": "Ahead of Midterms, Faculty Report Self-Censoring on DEI, Politics",
+   "lead": "Also in  Inside Higher Ed ’s latest faculty survey, professors report that AI has eroded their confidence in the authenticity of students’ work and damaged trust."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/berea-college-dsc00096-edit-image_205_x_203.jpg?itok=UyRhQPdc",
+    "width": 305,
+    "height": 203,
+    "alt": "Berea College health-care students standing around a hospital bed with a dummy in it"
+   },
+   "tags": [
+    {
+     "label": "Institutions",
+     "href": "https://www.insidehighered.com/index%2Ephp/news/institutions"
+    },
+    {
+     "label": "Specialized Colleges",
+     "href": "https://www.insidehighered.com/index%2Ephp/news/institutions/specialized-colleges"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/index%2Ephp/news/institutions/specialized-colleges/2026/10/23/5-things-know-about-work-colleges",
+   "title": "5 Things to Know About Work Colleges",
+   "lead": "Inside Higher Ed ’s recent two-part series on work colleges revealed what a select group of institutions can teach the rest of the sector."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/college-of-the-ozarks-farm-image_205_x_203.jpg?itok=5giGXljT",
+    "width": 305,
+    "height": 203,
+    "alt": "A College of the Ozarks student wearing rubber boots bottle feeds a black and white calf."
+   },
+   "tags": [
+    {
+     "label": "Institutions",
+     "href": "https://www.insidehighered.com/news/institutions"
+    },
+    {
+     "label": "Specialized Colleges",
+     "href": "https://www.insidehighered.com/news/institutions/specialized-colleges"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/institutions/specialized-colleges/2026/10/20/why-work-colleges-remain-rare",
+   "title": "Why Work Colleges Remain Rare",
+   "lead": "The institutions are known for giving students hands-on experience with a tuition break for their labor. But high costs and complexities of the model have constrained the sector."
+  }
+ ],
+ "pager": [
+  {
+   "label": "Current page 1",
+   "href": "https://www.insidehighered.com?page=0"
+  },
+  {
+   "label": "Page 2",
+   "href": "https://www.insidehighered.com?page=1"
+  },
+  {
+   "label": "Page 3",
+   "href": "https://www.insidehighered.com?page=2"
+  },
+  {
+   "label": "Page 4",
+   "href": "https://www.insidehighered.com?page=3"
+  },
+  {
+   "label": "Page 5",
+   "href": "https://www.insidehighered.com?page=4"
+  },
+  {
+   "label": "5",
+   "href": "https://www.insidehighered.com?page=5"
+  },
+  {
+   "label": "Next page Next",
+   "href": "https://www.insidehighered.com?page=1"
+  }
+ ]
+}

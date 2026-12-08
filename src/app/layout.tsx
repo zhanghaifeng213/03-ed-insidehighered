@@ -1,20 +1,13 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import { SiteHeader } from "@/components/sites/insidehighered/SiteHeader";
+import { CategoryNav } from "@/components/sites/insidehighered/CategoryNav";
+import { SiteFooter } from "@/components/sites/insidehighered/SiteFooter";
 
 export const metadata: Metadata = {
-  title: "Website Clone",
-  description: "Pixel-perfect website clone",
+  title: "Inside Higher Ed | Higher Education News, Career Advice, Events and Jobs",
+  description:
+    "Free Higher Education News, Jobs, Career Advice and Events for college and university faculty, adjuncts, graduate students, and administrators.",
 };
 
 export default function RootLayout({
@@ -23,11 +16,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="en" className="h-full antialiased">
+      <body className="min-h-full flex flex-col">
+        <SiteHeader />
+        <CategoryNav />
+        {children}
+        <SiteFooter />
+      </body>
     </html>
   );
 }

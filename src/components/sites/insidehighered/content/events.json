@@ -1,0 +1,40 @@
+{
+ "events": [
+  {
+   "month": "Dec",
+   "day": "8",
+   "type": "Vendor Webcast",
+   "href": "https://www.insidehighered.com/events/vendor-webcast/low-pay-or-low-value-rethinking-credentials-value",
+   "title": "Low Pay or Low Value? Rethinking Credentials of Value",
+   "lead": "Hear how state and regional leaders are building pathways to essential roles in rural and low-income regions.",
+   "when": [
+    "Tuesday",
+    "December 8, 2026",
+    "2:00 PM EST"
+   ],
+   "image": {
+    "src": "/sites/insidehighered/images/pages/ees-webads-2026nov05-300x250-20-281-29-0-max_325x325.jpg?itok=-Qp6jdfV",
+    "alt": "Low Pay or Low Value? Rethinking Credentials of Value"
+   },
+   "registerHref": "https://access.ihenow.com/low-pay-or-low-value-how-states-are-rethinking-credentials-of-value/?utm_campaign=pp-client-ad-webcast&amp;utm_source=events-page&amp;utm_medium=ihe-website&amp;utm_content=low-pay-or-low-value-how-states-are-rethinking-credentials-of-value-unbounce-lp"
+  },
+  {
+   "month": "Dec",
+   "day": "9",
+   "type": "Editorial Webcast",
+   "href": "https://www.insidehighered.com/events/editorial-webcast/student-success-outlook-2027-meeting-moment",
+   "title": "Student Success Outlook 2027: Meeting the Moment",
+   "lead": "Explore how student success leaders assess their institutions’ response to internal and external pressures, and where",
+   "when": [
+    "Wednesday",
+    "December 9, 2026",
+    "2:00 PM EST"
+   ],
+   "image": {
+    "src": "/sites/insidehighered/images/pages/banner-20ad-20300x250-max_325x325.png?itok=c5ZxsoEd",
+    "alt": "Student Success Outlook 2027: Meeting the Moment"
+   },
+   "registerHref": "https://access.ihenow.com/2026-survey-of-college-and-university-student-success-administrators/?utm_campaign=pp-client-survey-webcast&amp;utm_source=ihe-website&amp;utm_medium=events-page&amp;utm_content=2026-survey-of-college-and-university-student-success-administrators-unbounce-lp"
+  }
+ ]
+}

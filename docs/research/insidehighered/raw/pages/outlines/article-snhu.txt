@@ -1,0 +1,500 @@
+A href=#main-content class=visually-hidden focusable
+    >Skip to main content
+header id=header-main class=bg-black
+  nav id= class=header-main-nav container max-w-screen-2xl
+    A href=/ class=mr-2 site-logo
+    IMG 90x44 src=/themes/custom/ihe/logo.svg alt=Inside Higher Ed Home
+    A href=/search class=search
+        >Search Institutional Access Institutional Access Your institution provides full access to Inside Higher Ed content.
+    A href=/subscription class=
+        >Subscribe
+    A href=#off-canvas class=toggle responsive-menu-toggle-icon
+        >Menu
+    nav id=block-mainnavigation class=block md:3/4 justify-end hidden md:flex
+      A href=/search class=search
+          >Search
+      A href=/subscription class=button button--primary button--sm insider-membersh
+          >Subscribe
+      A href=/ihe-insider class=button button--primary button--sm insider-membersh
+          >Insider Dashboard
+      A href=/my-account class=cursor-pointer
+          >My Account
+          >Institutional Access
+          >Institutional Access Your institution provides full access to Inside Higher Ed content.
+      A href=/subscription class=insider-subscription-button insider-membership-but
+      A href=https://careers.insidehighered.com/ class=arrow-up-45
+          >Menu Subscribe Find a Job
+      A href=/news class=menu-label
+      A href=/news/faculty class=
+      A href=/news/faculty/contingent-faculty class=
+      A href=/news/faculty/curriculum class=
+      A href=/news/faculty/teaching class=
+      A href=/news/faculty/learning-assessment class=
+      A href=/news/faculty/diversity-equity class=
+      A href=/news/faculty/career-development class=
+      A href=/news/faculty/tenure class=
+      A href=/news/faculty/retirement class=
+      A href=/news/faculty/labor-unionization class=
+      A href=/news/faculty/shared-governance class=
+      A href=/news/faculty/academic-freedom class=
+      A href=/news/faculty/research class=
+      A href=/news/faculty/books-publishing class=
+      A href=/news/students class=
+      A href=/news/students/academics class=
+      A href=/news/students/graduate-students-and-postdocs class=
+      A href=/news/students/retention class=
+      A href=/news/students/financial-aid class=
+      A href=/news/students/careers class=
+      A href=/news/students/residential-life class=
+      A href=/news/students/athletics class=
+      A href=/news/students/free-speech class=
+      A href=/news/students/physical-mental-health class=
+      A href=/news/students/safety class=
+      A href=/news/diversity class=
+      A href=/news/diversity/race-ethnicity class=
+      A href=/news/diversity/sex-gender class=
+      A href=/news/diversity/socioeconomics class=
+      A href=/news/diversity/religion class=
+      A href=/news/diversity/disability class=
+      A href=/news/diversity/age class=
+      A href=/news/admissions class=
+      A href=/news/admissions/traditional-age class=
+      A href=/news/admissions/adult-post-traditional class=
+      A href=/news/admissions/transfer class=
+      A href=/news/admissions/graduate class=
+      A href=/news/tech-innovation class=
+      A href=/news/tech-innovation/teaching-learning class=
+      A href=/news/tech-innovation/artificial-intelligence class=
+      A href=/news/tech-innovation/digital-publishing class=
+      A href=/news/tech-innovation/data-analytics class=
+      A href=/news/tech-innovation/libraries class=
+      A href=/news/tech-innovation/administrative-tech class=
+      A href=/news/tech-innovation/alternative-credentials class=
+      A href=/news/business class=
+      A href=/news/business/financial-health class=
+      A href=/news/business/cost-cutting class=
+      A href=/news/business/revenue-strategies class=
+      A href=/news/business/academic-programs class=
+      A href=/news/business/physical-campuses class=
+      A href=/news/business/mergers-collaboration class=
+      A href=/news/business/fundraising class=
+      A href=/news/institutions class=
+      A href=/news/institutions/research-universities class=
+      A href=/news/institutions/regional-public-universities class=
+      A href=/news/institutions/community-colleges class=
+      A href=/news/institutions/private-nonprofit-colleges class=
+      A href=/news/institutions/minority-serving-institutions class=
+      A href=/news/institutions/religious-colleges class=
+      A href=/news/institutions/womens-colleges class=
+      A href=/news/institutions/specialized-colleges class=
+      A href=/news/institutions/profit-colleges class=
+      A href=/news/governance class=
+      A href=/news/governance/executive-leadership class=
+      A href=/news/governance/trustees-regents class=
+      A href=/news/governance/state-oversight class=
+      A href=/news/governance/accreditation class=
+      A href=/news/government class=
+      A href=/news/government/politics-elections class=
+      A href=/news/government/courts class=
+      A href=/news/government/student-aid-policy class=
+      A href=/news/government/science-research-policy class=
+      A href=/news/government/state-policy class=
+      A href=/news/government/colleges-localities class=
+      A href=/news/workplace class=
+      A href=/news/workplace/employee-satisfaction class=
+      A href=/news/workplace/remote-flexible-work class=
+      A href=/news/workplace/staff-issues class=
+      A href=/news/global class=
+      A href=/news/global/study-abroad class=
+      A href=/news/global/international-students-us class=
+      A href=/news/global/us-colleges-world class=
+          >News Faculty Toggle Faculty submenu Contingent Faculty Curriculum Teaching Learning & Assessment Diversity & Equity Career Develop
+      A href=/opinion class=menu-label
+      A href=/opinion/views class=
+      A href=/opinion/views/intellectual-affairs class=
+      A href=/opinion/career-advice class=
+      A href=/opinion/career-advice/seeking-faculty-job class=
+      A href=/opinion/career-advice/advancing-faculty class=
+      A href=/opinion/career-advice/teaching class=
+      A href=/opinion/career-advice/seeking-administrative-job class=
+      A href=/opinion/career-advice/advancing-administrator class=
+      A href=/opinion/career-advice/diversity class=
+      A href=/opinion/columns class=
+      A href=/opinion/columns/academic-worker class=
+      A href=/opinion/columns/beyond-transfer class=
+      A href=/opinion/columns/call-action class=
+      A href=/opinion/columns/confessions-community-college-dean class=
+      A href=/opinion/columns/debatable-ideas class=
+      A href=/opinion/columns/echoes-quad class=
+      A href=/opinion/columns/editors-note class=
+      A href=/opinion/columns/everything-is-fine class=
+      A href=/opinion/columns/just-visiting class=
+      A href=/opinion/columns/leadership-higher-education class=
+      A href=/opinion/columns/learning-innovation class=
+      A href=/opinion/columns/online-trending-now class=
+      A href=/opinion/columns/the-public-scholar class=
+      A href=/opinion/columns/resident-scholar class=
+      A href=/opinion/columns/small-world class=
+      A href=/opinion/columns/tough-love class=
+      A href=/opinion/letters class=
+      A href=/news/student-success class=
+      A href=/collections/student-voice/2025 class=
+      A href=/news/student-success/academic-life class=
+      A href=/news/student-success/health-wellness class=
+      A href=/news/student-success/college-experience class=
+      A href=/news/student-success/life-after-college class=
+      A href=/podcasts class=
+      A href=/podcasts/the-key class=
+      A href=/podcasts/academic-minute class=
+      A href=/shows/campus class=
+      A href=/shows/ihe-connect class=
+      A href=/podcasts/The-Pulse class=
+      A href=/podcasts/University-Innovation-Alliance class=
+      A href=/reports class=
+      A href=/events class=
+      A href=/news/quick-takes class=
+          >Opinion Views Toggle Views submenu Intellectual Affairs Career Advice Toggle Career Advice submenu Seeking a Faculty Job Advancing
+      A href=https://solutions.insidehighered.com/institutional-subscription-library class=
+      A href=https://solutions.insidehighered.com/marketing-solutions class=
+      A href=https://solutions.insidehighered.com/consultancy class=
+      A href=https://solutions.insidehighered.com/data-insights class=
+      A href=https://recruiters.insidehighered.com/ class=
+      A href=https://solutions.insidehighered.com/upcoming-events class=
+      A href=https://solutions.insidehighered.com/campus class=
+      A href=https://recruiters.insidehighered.com class=
+      A href=https://www.timeshighereducation.com/campus class=arrow-up-45
+      A href=/about class=
+      A href=/form/contact class=
+          >Solutions Institutional Subscriptions Advertising & Marketing Consulting Services Data & Insights Hiring & Jobs Event Partnerships
+          >Menu
+A href=https://solutions.insidehighered.com/branding class=
+    >Advertisement
+    >googletag.cmd.push(function() { googletag.display('js-dfp-tag-article_billboard'); });
+A href= class=
+nav id= class=ihe-section-path
+  A href=/news class=ihe-section-path__link
+  A href=/news/tech-innovation class=ihe-section-path__link
+  A href=/news/tech-innovation/teaching-learning class=ihe-section-path__link
+H1 [start]
+    >News · Tech & Innovation · Teaching & Learning How ‘Nimble’ SNHU Disrupted Higher Ed Once a small college bound by its location, S
+IMG 44x44 src=https://www.insidehighered.com/sites/default/files/styles/thumbnail/public/2026-11/KPalmer_Photocrop alt=
+A href=/author/kathryn-palmer class=ihe-byline__author
+    >By Kathryn Palmer December 7, 2026 Dec 7, 2026 6 min read
+A href=/author/kathryn-palmer class=
+    >How ‘Nimble’ SNHU Disrupted Higher Ed By Kathryn Palmer 6 min read
+aside id= class=aside-primary
+  A href=https://www.facebook.com/sharer/sharer.php?u=https://www.insidehighered.com/news class=social-facebook
+  A href=https://www.twitter.com/intent/tweet?url=https://www.insidehighered.com/news/tec class=social-twitter
+  A href=https://www.linkedin.com/sharing/share-offsite/?url=https://www.insidehighered.c class=social-linkedin
+  A href=https://bsky.app/intent/compose?text=https://www.insidehighered.com/news/tech-in class=social-bluesky
+  A href=mailto:?subject=How%20%E2%80%98Nimble%E2%80%99%20SNHU%20Disrupted%20Higher%20Ed& class=social-email
+  A href=# class=
+main id= class=sm:px-2 md:pb-4 md:flex-1
+  article id= class=node
+    IMG 650x433 src=/sites/default/files/styles/max_650x650/public/2026-12/SNHU_book_Business_of_Hope.jpg?itok=pWmsCCNa alt=Cover of the book “The Business of Hope: How SNHU Disrupted 
+        >SNHU was among the early adopters of online education.
+        >Harvard Education Press | TW Farlow/iStock/Getty Images
+    A href=https://hep.gse.harvard.edu/9798895571323/the-business-of-hope/ class=
+    H2 [start]
+    A href=https://www.insidehighered.com/news/faculty/tenure/2026/12/07/auburn-lands-3-big class=
+    A href=https://www.insidehighered.com/news/faculty/curriculum/2026/12/07/faculty-push-b class=
+    A href=https://www.insidehighered.com/news/quick-takes/2026/12/07/nccu-rescinds-controv class=
+        >Over the past 20 years, Southern New Hampshire University has transformed from a struggling college with a few thousand students i
+        >The book’s debut comes two years after LeBlanc retired from the university. Although SNHU’s Board of Directors originally asked hi
+        >“I loved the place too much to tell the story objectively or accurately, and my first attempts at writing it read too much like a 
+    A href=https://www.simonandschuster.com/books/Broken/Paul-LeBlanc/9781637741764 class=
+        >Instead, the university hired Margaret Moffett—a journalist who helped LeBlanc write his 2022 book, Broken: How Our Social Systems
+    A href=https://solutions.insidehighered.com/branding class=
+        >Advertisement
+        >googletag.cmd.push(function() { googletag.display('js-dfp-tag-article_leaderboard_1'); });
+        >Moffett, who conducted dozens of interviews with SNHU-related sources, spoke with Inside Higher Ed about the book. This interview 
+        >Q: SNHU’s origins date back to 1932. What was it like before it became a household name in online education in the 21st century?
+        >A: It started out as a private business college in a storefront in downtown Manchester, N.H. It was owned by the Shapiro family, w
+    A href=https://solutions.insidehighered.com/branding class=
+        >Advertisement
+        >googletag.cmd.push(function() { googletag.display('js-dfp-tag-article_leaderboard_2'); });
+    IMG 279x419 src=/sites/default/files/styles/large/public/2026-12/MOffettheadshot.jpg?itok=jbpUK47l alt=headshot of brown haired woman wearing a gray cowl-neck swea
+        >Margaret Moffett
+        >When Richard Gustafson took over the presidency in 1987, he became the first nonfamily member to lead SNHU, which was known as New
+        >By the mid-1990s, it became a nonprofit. That was a real turning point in terms of not having to have a profit-driven mission anym
+    H2 [start]
+    A href=/news/tech-innovation/administrative-tech/2026/11/30/meet-company-cashing-syllab class=
+    A href=/opinion/columns/small-world/2026/12/02/how-one-college-working-save-itself class=
+    A href=/opinion/views/2026/11/30/4-year-phd-design-choice-opinion class=
+        >Editor's Picks Meet the Company Cashing In on Syllabus Transparency How One College Is Working to Save Itself The 4-Year Ph.D. Is 
+        >Q: How did SNHU first get into the online learning space?
+        >A: In 1995, Gustafson made a deal with the Navy to offer distance education, which was essentially correspondence school. It was a
+        >Q: Online learning was still nascent when LeBlanc took the helm in 2003. How was SNHU able to scale its online enrollment and beco
+        >A: It’s a very singular thing in higher ed. It’s something that has never happened before and probably won’t ever happen again.
+        >Scaling online education isn’t in and of itself remarkable, because other institutions have done it, though maybe not to the level
+        >In one example, they realized they were losing a lot of potential students who had gone to other colleges and dropped out. In orde
+        >SNHU also took everything they could find from the for-profit universities that dominated the online education market at the time.
+        >It also invested big in marketing. SNHU put ads on television to help students see themselves as college material. And make no mis
+        >That was new.
+        >Higher education just does not typically move like that, but SNHU offers an important lesson on the value of being nimble and not 
+        >Q: What kind of challenges did SNHU face in its efforts to scale online education?
+        >A: First, there was a lot of faculty pushback to online learning at SNHU, as there was everywhere. It had to convince the faculty 
+        >Most of SNHU’s problems came from moving so quickly. A lot of their problems came from not anticipating that making these changes 
+        >The biggest failure of that time was when SNHU tried to expand to China and it just didn’t work. They spent a ton of money but the
+        >There was also an instance of $1.15 million fraud [committed by Raymond C. Prouty, budget director for the athletics department] t
+        >SNHU moved really fast. It broke a lot of things. But at the end of the day, the bad things weren’t that awful.
+        >Q: While not every college wants to, or can, become an SNHU, many more are trying to build their online enrollments. What lessons 
+        >A: Higher education is notoriously slow to make change, and the book shows that SNHU wasn’t that way when it was building its onli
+        >Higher education just does not typically move like that, but SNHU offers an important lesson on the value of being nimble and not 
+  H2 [start]
+  A href=/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline class=
+  IMG 192x128 src=/sites/default/files/styles/image_192_x_128/public/2026-12/multiple_choice_test_padlock.jpg?itok=wsq alt=A photo illustration of a pencil hovering over a multiple ch
+      >Next Story
+  A href=/news/quick-takes class=
+      >Quick Takes
+  H3 [start]
+  A href=/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline class=
+      >College Board Hack Delays Early Applicants and Impacts SAT Takers
+  H2 [start]
+  A href=/news/admissions/adult-post-traditional class=
+      >Found In Adult & Post-Traditional
+  H2 [start]
+  A href=/news/tech-innovation/teaching-learning/2026/11/24/book-explores-new-american-fr class=
+  IMG 192x128 src=/sites/default/files/styles/image_192_x_128/public/2026-11/Book_The_New_American_Frontier_Rachel_Lip alt=Cover of “The New American Frontier: Job Training for the Ne
+      >More from Teaching & Learning
+  A href=/news/tech-innovation class=
+  A href=/news/tech-innovation/teaching-learning class=
+      >Tech & Innovation Teaching & Learning
+  H3 [start]
+  A href=/news/tech-innovation/teaching-learning/2026/11/24/book-explores-new-american-fr class=
+      >Book Explores ‘New American Frontier’ of Training for Tech Jobs
+      >“These are not your grandfather’s factory jobs,” Rachel Lipson writes, but community colleges are wel
+      >9 min read
+  A href=/opinion/columns/just-visiting/2026/11/13/what-if-anything-do-we-value-about-tea class=
+  IMG 192x128 src=/sites/default/files/styles/image_192_x_128/public/2023-04/Blog-Logo-Just%20Visiting-b.png?itok=yOi3 alt=A postcard with stamps from institutions where the author ha
+      >Opinion
+  A href=/opinion/columns class=
+  A href=/opinion/columns/just-visiting class=
+      >Columns Just Visiting
+  H3 [start]
+  A href=/opinion/columns/just-visiting/2026/11/13/what-if-anything-do-we-value-about-tea class=
+      >What (if Anything) Do We Value About Teaching Writing?
+      >We’re making progress, but progress is hindered by not talking more about what values we’re trying to live by.
+      >8 min read
+  A href=/opinion/career-advice/teaching/2026/11/13/what-kindergarten-and-college-teachin class=
+  IMG 192x128 src=/sites/default/files/styles/image_192_x_128/public/2026-11/GettyImages-2184734937.jpg?itok=eaztHGFT alt=A group of highly engaged kindergartners participate in a le
+      >Opinion
+  A href=/opinion/career-advice class=
+  A href=/opinion/career-advice/teaching class=
+      >Career Advice Teaching
+  H3 [start]
+  A href=/opinion/career-advice/teaching/2026/11/13/what-kindergarten-and-college-teachin class=
+      >What Teaching Kindergarten Taught Me About Teaching College
+      >In one hard semester, I unlearned everything I’d learned from my years on the kindergarten carpet.
+      >5 min read
+aside id= class=aside-secondary
+  A href=https://solutions.insidehighered.com/branding class=
+      >Advertisement
+      >googletag.cmd.push(function() { googletag.display('js-dfp-tag-article_sidebar_top'); });
+      >Dec
+  A href=https://access.ihenow.com/low-pay-or-low-value-how-states-are-rethinking-credent class=
+      >Register now
+  H2 [start]
+  A href=/events/vendor-webcast/low-pay-or-low-value-rethinking-credentials-value class=
+      >Vendor Webcast Low Pay or Low Value? Rethinking Credentials of Value Hear how state and regional leaders are building pathways to 
+  A href=https://access.ihenow.com/low-pay-or-low-value-how-states-are-rethinking-credent class=
+      >Register now
+      >Dec8
+  A href=/events/vendor-webcast/low-pay-or-low-value-rethinking-credentials-value class=
+  IMG 252x210 src=/sites/default/files/styles/max_325x325/public/2026-11/EES-WebAds_2026NOV05_300x250%20%281%29_0.jpg? alt=Low Pay or Low Value? Rethinking Credentials of Value
+  A href=https://solutions.insidehighered.com/branding class=
+      >Advertisement
+      >googletag.cmd.push(function() { googletag.display('js-dfp-tag-article_sidebar_bottom'); });
+  H2 [start]
+  A href=https://www.timeshighereducation.com/campus class=
+      >Campus
+      >Resources for faculty and staff.
+  A href=https://timeshighereducation.com/campus/give-students-career-ladder-networks-ope class=
+      >Give students a career ladder with networks that open doors
+  A href=https://timeshighereducation.com/campus/teach-research-skills-when-and-where-stu class=
+      >Teach research skills when and where students need them
+  A href=https://timeshighereducation.com/campus/access-does-not-equal-belonging-making-h class=
+      >Access does not equal belonging: making the hidden curriculum visible
+  A href=https://timeshighereducation.com/campus/brief-encounters-study-abroad-reimagined class=
+      >Brief encounters: study abroad reimagined for wider participation
+  A href=https://timeshighereducation.com/campus/drawing-line-between-ai-supports-researc class=
+      >Drawing the line between AI that supports research and AI that produces knowledge
+    >Don't miss a single story Subscribe for unlimited access to news and opinion.
+A href=/subscribe class=subscribe-box-button
+    >Subscribe for $119/year
+footer id=footer class=full-bleed bg-black text-white
+  H2 [start]
+  A href=/form/contact class=
+  A href=/about class=
+  A href=/work-us class=
+  A href=/our-history class=
+  A href=/team class=
+  A href=/marketing-solutions class=
+  A href=/subscription class=
+  A href=https://careers.insidehighered.com/ class=
+  A href=https://recruiters.insidehighered.com/ class=
+      >Company Contact Us About Us Work with Us History Meet the Team Advertise Subscriptions Find a Job Post a Job
+  H2 [start]
+  A href=/rights-and-permissions class=
+  A href=/privacy class=
+  A href=/terms-of-service class=
+  A href=/form/data-sharing-opt-out class=
+      >Legal Rights & Permissions Privacy Terms of Service Do Not Sell or Share My Personal Information
+  H2 [start]
+      >Newsletter Create a free account and get higher ed's most essential news, analysis, and career advice delivered to your inbox. Sig
+  A href=https://www.facebook.com/pages/Inside-Higher-Ed/22711416526 class=
+  A href=https://twitter.com/insidehighered/ class=
+  A href=https://www.instagram.com/insidehighered/ class=
+  A href=https://www.linkedin.com/company/inside-higher-ed/ class=
+      >Copyright © 2026 Inside Higher Ed All rights reserved.
+header id= class=modal__header
+  H2 [start]
+    >Email Settings
+    >Save Preferences
+    >Log in to manage your newsletter preferences. Log In Create Account
+A href=/ihe-insider class=cursor-pointer
+A href=/my-account class=cursor-pointer
+A href=/subscription class=insider-subscription-button insider-membership-but
+A href=https://careers.insidehighered.com class=arrow-up-45
+A href=/news class=menu-label
+A href=/news/faculty class=
+A href=/news/faculty/contingent-faculty class=
+A href=/news/faculty/curriculum class=
+A href=/news/faculty/teaching class=
+A href=/news/faculty/learning-assessment class=
+A href=/news/faculty/diversity-equity class=
+A href=/news/faculty/career-development class=
+A href=/news/faculty/tenure class=
+A href=/news/faculty/retirement class=
+A href=/news/faculty/labor-unionization class=
+A href=/news/faculty/shared-governance class=
+A href=/news/faculty/academic-freedom class=
+A href=/news/faculty/research class=
+A href=/news/faculty/books-publishing class=
+A href=/news/students class=
+A href=/news/students/academics class=
+A href=/news/students/graduate-students-and-postdocs class=
+A href=/news/students/retention class=
+A href=/news/students/financial-aid class=
+A href=/news/students/careers class=
+A href=/news/students/residential-life class=
+A href=/news/students/athletics class=
+A href=/news/students/free-speech class=
+A href=/news/students/physical-mental-health class=
+A href=/news/students/safety class=
+A href=/news/diversity class=
+A href=/news/diversity/race-ethnicity class=
+A href=/news/diversity/sex-gender class=
+A href=/news/diversity/socioeconomics class=
+A href=/news/diversity/religion class=
+A href=/news/diversity/disability class=
+A href=/news/diversity/age class=
+A href=/news/admissions class=
+A href=/news/admissions/traditional-age class=
+A href=/news/admissions/adult-post-traditional class=
+A href=/news/admissions/transfer class=
+A href=/news/admissions/graduate class=
+A href=/news/tech-innovation class=
+A href=/news/tech-innovation/teaching-learning class=
+A href=/news/tech-innovation/artificial-intelligence class=
+A href=/news/tech-innovation/digital-publishing class=
+A href=/news/tech-innovation/data-analytics class=
+A href=/news/tech-innovation/libraries class=
+A href=/news/tech-innovation/administrative-tech class=
+A href=/news/tech-innovation/alternative-credentials class=
+A href=/news/business class=
+A href=/news/business/financial-health class=
+A href=/news/business/cost-cutting class=
+A href=/news/business/revenue-strategies class=
+A href=/news/business/academic-programs class=
+A href=/news/business/physical-campuses class=
+A href=/news/business/mergers-collaboration class=
+A href=/news/business/fundraising class=
+A href=/news/institutions class=
+A href=/news/institutions/research-universities class=
+A href=/news/institutions/regional-public-universities class=
+A href=/news/institutions/community-colleges class=
+A href=/news/institutions/private-nonprofit-colleges class=
+A href=/news/institutions/minority-serving-institutions class=
+A href=/news/institutions/religious-colleges class=
+A href=/news/institutions/womens-colleges class=
+A href=/news/institutions/specialized-colleges class=
+A href=/news/institutions/profit-colleges class=
+A href=/news/governance class=
+A href=/news/governance/executive-leadership class=
+A href=/news/governance/trustees-regents class=
+A href=/news/governance/state-oversight class=
+A href=/news/governance/accreditation class=
+A href=/news/government class=
+A href=/news/government/politics-elections class=
+A href=/news/government/courts class=
+A href=/news/government/student-aid-policy class=
+A href=/news/government/science-research-policy class=
+A href=/news/government/state-policy class=
+A href=/news/government/colleges-localities class=
+A href=/news/workplace class=
+A href=/news/workplace/employee-satisfaction class=
+A href=/news/workplace/remote-flexible-work class=
+A href=/news/workplace/staff-issues class=
+A href=/news/global class=
+A href=/news/global/study-abroad class=
+A href=/news/global/international-students-us class=
+A href=/news/global/us-colleges-world class=
+A href=/opinion class=menu-label
+A href=/opinion class=
+A href=/opinion/views class=
+A href=/opinion/views/intellectual-affairs class=
+A href=/opinion/career-advice class=
+A href=/opinion/career-advice/seeking-faculty-job class=
+A href=/opinion/career-advice/advancing-faculty class=
+A href=/opinion/career-advice/teaching class=
+A href=/opinion/career-advice/seeking-administrative-job class=
+A href=/opinion/career-advice/advancing-administrator class=
+A href=/opinion/career-advice/diversity class=
+A href=/opinion/columns class=
+A href=/opinion/columns/academic-worker class=
+A href=/opinion/columns/beyond-transfer class=
+A href=/opinion/columns/call-action class=
+A href=/opinion/columns/confessions-community-college-dean class=
+A href=/opinion/columns/debatable-ideas class=
+A href=/opinion/columns/echoes-quad class=
+A href=/opinion/columns/editors-note class=
+A href=/opinion/columns/everything-is-fine class=
+A href=/opinion/columns/just-visiting class=
+A href=/opinion/columns/leadership-higher-education class=
+A href=/opinion/columns/learning-innovation class=
+A href=/opinion/columns/online-trending-now class=
+A href=/opinion/columns/the-public-scholar class=
+A href=/opinion/columns/resident-scholar class=
+A href=/opinion/columns/small-world class=
+A href=/opinion/columns/tough-love class=
+A href=/opinion/letters class=
+A href=/news/student-success class=
+A href=/collections/student-voice/2025 class=
+A href=/news/student-success/academic-life class=
+A href=/news/student-success/health-wellness class=
+A href=/news/student-success/college-experience class=
+A href=/news/student-success/life-after-college class=
+A href=/podcasts class=
+A href=/podcasts/the-key class=
+A href=/podcasts/academic-minute class=
+A href=/shows/campus class=
+A href=/shows/ihe-connect class=
+A href=/podcasts/The-Pulse class=
+A href=/podcasts/University-Innovation-Alliance class=
+A href=/reports class=
+A href=/events class=
+A href=/news/quick-takes class=
+A href=https://solutions.insidehighered.com/institutional-subscription-library class=
+A href=https://solutions.insidehighered.com/marketing-solutions class=
+A href=https://solutions.insidehighered.com/consultancy class=
+A href=https://solutions.insidehighered.com/data-insights class=
+A href=https://recruiters.insidehighered.com/ class=
+A href=https://solutions.insidehighered.com/upcoming-events class=
+A href=https://solutions.insidehighered.com/campus class=
+A href=https://recruiters.insidehighered.com class=
+A href=https://www.timeshighereducation.com/campus class=arrow-up-45
+A href=/about class=
+A href=/form/contact class=
+    >Menu Insider Dashboard My Account Subscribe Find a Job News Faculty Contingent Faculty Curriculum Teaching Learning & Assessment D
+DONE

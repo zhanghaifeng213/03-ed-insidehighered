@@ -1,0 +1,179 @@
+{
+ "cards": [
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/university-of-louisville-gettyimages-657510492-edit-image_205_x_203.jpg?itok=J0kEzki0",
+    "width": 305,
+    "height": 203,
+    "alt": "Grawemeyer Hall and University seal welcome visitors to the University of Louisville, Kentucky."
+   },
+   "tags": [
+    {
+     "label": "Diversity",
+     "href": "https://www.insidehighered.com/news/diversity"
+    },
+    {
+     "label": "Race & Ethnicity",
+     "href": "https://www.insidehighered.com/news/diversity/race-ethnicity"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/04/black-student-priority-removed-taylor-scholarships",
+   "title": "Black Student Priority Removed From Breonna Taylor Scholarships",
+   "lead": "An artist funded the awards by selling a portrait of the woman Louisville police killed in 2020. Her preference for African American recipients was removed as part of the University of Louisville’s efforts to strip racial criteria."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/students-reading-dorm-gettyimages-2223138852-edit-image_205_x_203.jpg?itok=u2epjpdV",
+    "width": 305,
+    "height": 203,
+    "alt": "A stock image of two women studying in their dorm room, one reading at a desk and the other working on her laptop. Both women are Black."
+   },
+   "tags": [
+    {
+     "label": "Quick Takes",
+     "href": "https://www.insidehighered.com/news/quick-takes"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/quick-takes/2026/12/04/hud-probes-28-colleges-racial-housing-discrimination",
+   "title": "HUD Probes 28 Colleges for Alleged Racial Housing Discrimination"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/austin-peay-state-university-gettyimages-470232130-edit-image_205_x_203.jpg?itok=6mrqNl6o",
+    "width": 305,
+    "height": 203,
+    "alt": "A redbrick building with four white columns holding up a portico, with trees in the foreground."
+   },
+   "tags": [
+    {
+     "label": "Diversity",
+     "href": "https://www.insidehighered.com/news/diversity"
+    },
+    {
+     "label": "Race & Ethnicity",
+     "href": "https://www.insidehighered.com/news/diversity/race-ethnicity"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/diversity/race-ethnicity/2026/12/04/austin-peay-state-apologizes-response-noose",
+   "title": "Austin Peay State University Apologizes for ‘Insensitive’ Response to Noose",
+   "lead": "University leaders said the placement of the noose by a student was not racially motivated, but acknowledged they could have issued clearer communication denouncing hate."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/bellarmine-image_205_x_203.jpg?itok=11gl4FQc",
+    "width": 305,
+    "height": 203,
+    "alt": "A photo of a brick arch over a road. The arch says \"Bellarmine University\" on it. It's surrounded by trees."
+   },
+   "tags": [
+    {
+     "label": "Quick Takes",
+     "href": "https://www.insidehighered.com/news/quick-takes"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/quick-takes/2026/12/03/bellarmine-drops-push-end-racial-criteria-scholarships",
+   "title": "Bellarmine Drops Push to Remove Racial Criteria From Dead Donors’ Scholarships"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/mlk-martin-luther-king-speech-getty-image_205_x_203.jpg?itok=Z-a5K0lo",
+    "width": 305,
+    "height": 203,
+    "alt": "Martin Luther King Jr. waves to supporters 28 August 1963 on the Mall in Washington, D.C."
+   },
+   "tags": [
+    {
+     "label": "Quick Takes",
+     "href": "https://www.insidehighered.com/news/quick-takes"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/quick-takes/2026/12/03/rowan-university-revives-mlk-day-breakfast-one-more-year",
+   "title": "Rowan University Revives MLK Day Breakfast for One More Year"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/gettyimages-2208901207-20-281-29-image_205_x_203.jpg?itok=YxuFz6mF",
+    "width": 305,
+    "height": 203,
+    "alt": "Multicolored silhouettes of people with speech balloons filled with different colors."
+   },
+   "tags": [
+    {
+     "label": "Student Success",
+     "href": "https://www.insidehighered.com/news/student-success"
+    },
+    {
+     "label": "Health & Wellness",
+     "href": "https://www.insidehighered.com/news/student-success/health-wellness"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/student-success/health-wellness/2026/12/02/supporting-autistic-students-enrollment",
+   "title": "Supporting Autistic Students Before Enrollment",
+   "lead": "A new partnership aims to help neurodivergent students make more informed college decisions through greater transparency around campus support."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/gettyimages-2129203687-image_205_x_203.jpg?itok=_lCJbzLW",
+    "width": 305,
+    "height": 203,
+    "alt": "A college campus glimpsed through bare tree branches."
+   },
+   "tags": [
+    {
+     "label": "Quick Takes",
+     "href": "https://www.insidehighered.com/index%2Ephp/news/quick-takes"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/index%2Ephp/news/quick-takes/2026/12/02/u-minnesota-closes-culturally-specific-housing",
+   "title": "U of Minnesota Closes Culturally Specific Housing Communities"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/gettyimages-2211522404-image_205_x_203.jpg?itok=StGbBLLi",
+    "width": 305,
+    "height": 203,
+    "alt": "A drawing of silhouettes of different people, drawn in many different colors, with speech bubbles."
+   },
+   "tags": [
+    {
+     "label": "Views",
+     "href": "https://www.insidehighered.com/opinion/views"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/views/2026/12/02/most-faculty-actually-value-viewpoint-diversity-opinion",
+   "title": "Most Faculty Actually Value Viewpoint Diversity",
+   "lead": "Support for intellectual pluralism among faculty is stronger than you might think.",
+   "byline": "By Dylan Selterman and Shiri Spitz Siddiqi"
+  }
+ ],
+ "pager": [
+  {
+   "label": "Current page 1",
+   "href": "https://www.insidehighered.com?page=0"
+  },
+  {
+   "label": "Page 2",
+   "href": "https://www.insidehighered.com?page=1"
+  },
+  {
+   "label": "Page 3",
+   "href": "https://www.insidehighered.com?page=2"
+  },
+  {
+   "label": "Page 4",
+   "href": "https://www.insidehighered.com?page=3"
+  },
+  {
+   "label": "Page 5",
+   "href": "https://www.insidehighered.com?page=4"
+  },
+  {
+   "label": "478",
+   "href": "https://www.insidehighered.com?page=478"
+  },
+  {
+   "label": "Next page Next",
+   "href": "https://www.insidehighered.com?page=1"
+  }
+ ]
+}

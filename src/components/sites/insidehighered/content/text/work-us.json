@@ -1,0 +1,53 @@
+{
+ "title": "Work with Us",
+ "blocks": [
+  {
+   "type": "p",
+   "html": "The Most Influential and Engaged Community in Higher Education"
+  },
+  {
+   "type": "p",
+   "html": "<strong>Working at <em>Inside Higher Ed</em></strong>"
+  },
+  {
+   "type": "p",
+   "html": "<em>Inside Higher Ed</em> is dedicated to delivering independent news and analysis that informs the world about higher education while providing essential tools and services to help organizations and professionals be more effective."
+  },
+  {
+   "type": "p",
+   "html": "We provide a competitive salary commensurate with experience as well as a generous slate of benefits, including low-cost (to employee) health care coverage, company-paid vision and dental coverage, 401(k) match, unlimited sick leave, 18 days paid vacation and 11 paid holidays. Our modern office is conveniently located in the heart of downtown D.C., and we follow a hybrid in-office/remote work model."
+  },
+  {
+   "type": "p",
+   "html": "<em>Inside Higher Ed</em> is committed to diversity in the workplace and is an equal-opportunity employer. If you’re looking for an opportunity to work collaboratively with smart and dedicated colleagues, apply today."
+  },
+  {
+   "type": "h2",
+   "text": "Get to Know Us"
+  },
+  {
+   "type": "h3",
+   "text": "Meet The Team"
+  },
+  {
+   "type": "p",
+   "html": "The people behind IHE."
+  },
+  {
+   "type": "h3",
+   "text": "Our History"
+  },
+  {
+   "type": "p",
+   "html": "Learn about our founding."
+  },
+  {
+   "type": "h3",
+   "text": "Ownership Statement"
+  },
+  {
+   "type": "p",
+   "html": "Read more about our owners."
+  }
+ ]
+}

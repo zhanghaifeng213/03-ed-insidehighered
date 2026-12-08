@@ -1,0 +1,61 @@
+{
+ "title": "About Us",
+ "blocks": [
+  {
+   "type": "p",
+   "html": "&nbsp;<em>Inside Higher Ed</em> provides the latest news, analysis and solutions for the entire higher education community. <em>Inside Higher Ed</em> is owned by <a href=\"https://www.timeshighereducation.com\" target=\"_blank\" rel=\"noreferrer noopener\">Times Higher Education</a> (THE), the world’s most authoritative source of data, analysis and information on higher education, with five decades’ experience dedicated to the field."
+  },
+  {
+   "type": "p",
+   "html": "Our mission is to provide forward-looking insights and services to the entire higher education community, empowering individuals and organizations to excel and transform learners’ lives.​​"
+  },
+  {
+   "type": "p",
+   "html": "We are proud to have earned the trust and loyalty of more than 2 million monthly readers by speaking as a fiercely independent voice, providing thoughtful, substantive analysis on the pressing issues facing higher education today."
+  },
+  {
+   "type": "p",
+   "html": "In addition to our news and services, we offer the best editorial and marketing solutions for organizations and employers. We tailor them to your goals, helping you reach your target audience with the right message at the right time."
+  },
+  {
+   "type": "p",
+   "html": "In late 2023, <em>Inside Higher Ed</em> named Sara Custer as editor-in-chief. <a href=\"https://www.insidehighered.com/inside-higher-ed-names-sara-custer-editor-chief\">Read more here</a>."
+  },
+  {
+   "type": "h2",
+   "text": "Get to Know Us"
+  },
+  {
+   "type": "h3",
+   "text": "Work With Us"
+  },
+  {
+   "type": "p",
+   "html": "View our job openings."
+  },
+  {
+   "type": "h3",
+   "text": "Meet The Team"
+  },
+  {
+   "type": "p",
+   "html": "The people behind IHE."
+  },
+  {
+   "type": "h3",
+   "text": "Our History"
+  },
+  {
+   "type": "p",
+   "html": "Learn about our founding."
+  },
+  {
+   "type": "h3",
+   "text": "Ownership Statement"
+  },
+  {
+   "type": "p",
+   "html": "Read more about our owners."
+  }
+ ]
+}

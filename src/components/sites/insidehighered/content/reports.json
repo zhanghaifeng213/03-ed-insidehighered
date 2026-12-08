@@ -1,0 +1,81 @@
+{
+ "reports": [
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/cover-2026-ihe-ssa-survey-final-310x0.jpg?itok=oQ5p2XHG",
+    "width": 310,
+    "height": 401,
+    "alt": "2026 Survey of College and University Student Success Administrators"
+   },
+   "href": "https://www.insidehighered.com/reports/2026/11/03/2026-survey-college-and-university-student-success-administrators",
+   "title": "2026 Survey of College and University Student Success Administrators",
+   "lead": "Explore exclusive insights from the 2026 Survey of College and University Student Success Administrators to learn how these leaders are navigating persistent financial and mental health barriers to student success, shifting workforce expectations, federal policy changes and the rapid adoption of AI."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/tmo-20leadership-20report-203-20cover-310x0.png?itok=XhcYqbCw",
+    "width": 310,
+    "height": 438,
+    "alt": "Campus Infrastructure and Student Experience in the U.S."
+   },
+   "href": "https://www.insidehighered.com/reports/2026/10/30/campus-infrastructure-and-student-experience-us-insights-ai-and-digital-maturity",
+   "title": "Campus Infrastructure and Student Experience in the U.S.: Insights from the AI and Digital Maturity Index 2026",
+   "lead": "Download this FREE leadership report to explore the trends shaping campus connectivity before posing recommendations for its enhancement."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/cover-ihe-tmobile-leadership-report-2-310x0.png?itok=LclwAWuh",
+    "width": 310,
+    "height": 438,
+    "alt": "AI Readiness in U.S. University Teaching and Learning: Insights from the AI and Digital Maturity Index 2026"
+   },
+   "href": "https://www.insidehighered.com/reports/2026/10/15/ai-readiness-us-university-teaching-and-learning-insights-ai-and-digital",
+   "title": "AI Readiness in U.S. University Teaching and Learning: Insights from the AI and Digital Maturity Index 2026",
+   "lead": "Download this FREE leadership report to explore the current levels of digital, AI and data maturity in the teaching and learning practices of higher ed institutions across the U.S."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/ihe-20cover-20ai-20and-20research-20infrastructure-20in-20the-20u-s-20insights-20from-20the-20ai-20and-20digital-20maturity-20index-202026-310x0.png?itok=rq6vahev",
+    "width": 310,
+    "height": 438,
+    "alt": "AI and Research Infrastructure in the U.S.: Insights from the AI and Digital Maturity Index 2026"
+   },
+   "href": "https://www.insidehighered.com/reports/2026/09/24/ai-and-research-infrastructure-us-insights-ai-and-digital-maturity-index-2026",
+   "title": "AI and Research Infrastructure in the U.S.: Insights from the AI and Digital Maturity Index 2026",
+   "lead": "Download this FREE leadership report to explore the current levels of digital, AI and data maturity in the research practices of higher ed institutions across the U.S."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/cover-ihe-modo-dg-310x0.png?itok=eKok6RWM",
+    "width": 310,
+    "height": 401,
+    "alt": "Beyond the AI Race: Securing Real Returns on Campus Tech"
+   },
+   "href": "https://www.insidehighered.com/reports/2026/09/22/beyond-ai-race-securing-real-returns-campus-tech",
+   "title": "Beyond the AI Race: Securing Real Returns on Campus Tech",
+   "lead": "Download this FREE decision guide to explore the ROI that institutions are seeing from AI to date, and where those investments are delivering results."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/cover-2026-ihe-provost-survey-310x0.png?itok=xLJ60ZEU",
+    "width": 310,
+    "height": 401,
+    "alt": "2026 Survey of College and University Chief Academic Officers"
+   },
+   "href": "https://www.insidehighered.com/reports/2026/09/22/2026-survey-college-and-university-chief-academic-officers",
+   "title": "2026 Survey of College and University Chief Academic Officers",
+   "lead": "Explore exclusive insights from the 2026 Survey of College and University Chief Academic Officers to learn what these campus leaders are saying about working in academic affairs today."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/cover-ihe-tiaa-dg-310x0.png?itok=zQHtexQL",
+    "width": 310,
+    "height": 401,
+    "alt": "The Workforce Sustainability Challenge: Managing People Costs While Investing in Institutional Capacity"
+   },
+   "href": "https://www.insidehighered.com/reports/2026/09/08/workforce-sustainability-challenge-managing-people-costs-while-investing",
+   "title": "The Workforce Sustainability Challenge: Managing People Costs While Investing in Institutional Capacity",
+   "lead": "Download this FREE decision guide to explore how colleges and universities can recast workforce strategy—balancing employee well-being, student success and financial sustainability in a dynamic but constrained operating environment."
+  }
+ ]
+}

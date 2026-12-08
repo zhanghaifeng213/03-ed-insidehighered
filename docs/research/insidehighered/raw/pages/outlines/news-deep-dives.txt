@@ -1,0 +1,468 @@
+A href=#main-content class=visually-hidden focusable
+    >Skip to main content
+header id=header-main class=bg-black
+  nav id= class=header-main-nav container max-w-screen-2xl
+    A href=/ class=mr-2 site-logo
+    IMG 90x44 src=/themes/custom/ihe/logo.svg alt=Inside Higher Ed Home
+    A href=/search class=search
+        >Search Institutional Access Institutional Access Your institution provides full access to Inside Higher Ed content.
+    A href=/subscription class=
+        >Subscribe
+    A href=#off-canvas class=toggle responsive-menu-toggle-icon
+        >Menu
+    nav id=block-mainnavigation class=block md:3/4 justify-end hidden md:flex
+      A href=/search class=search
+          >Search
+      A href=/subscription class=button button--primary button--sm insider-membersh
+          >Subscribe
+      A href=/ihe-insider class=button button--primary button--sm insider-membersh
+          >Insider Dashboard
+      A href=/my-account class=cursor-pointer
+          >My Account
+          >Institutional Access
+          >Institutional Access Your institution provides full access to Inside Higher Ed content.
+      A href=/subscription class=insider-subscription-button insider-membership-but
+      A href=https://careers.insidehighered.com/ class=arrow-up-45
+          >Menu Subscribe Find a Job
+      A href=/news class=menu-label
+      A href=/news/faculty class=
+      A href=/news/faculty/contingent-faculty class=
+      A href=/news/faculty/curriculum class=
+      A href=/news/faculty/teaching class=
+      A href=/news/faculty/learning-assessment class=
+      A href=/news/faculty/diversity-equity class=
+      A href=/news/faculty/career-development class=
+      A href=/news/faculty/tenure class=
+      A href=/news/faculty/retirement class=
+      A href=/news/faculty/labor-unionization class=
+      A href=/news/faculty/shared-governance class=
+      A href=/news/faculty/academic-freedom class=
+      A href=/news/faculty/research class=
+      A href=/news/faculty/books-publishing class=
+      A href=/news/students class=
+      A href=/news/students/academics class=
+      A href=/news/students/graduate-students-and-postdocs class=
+      A href=/news/students/retention class=
+      A href=/news/students/financial-aid class=
+      A href=/news/students/careers class=
+      A href=/news/students/residential-life class=
+      A href=/news/students/athletics class=
+      A href=/news/students/free-speech class=
+      A href=/news/students/physical-mental-health class=
+      A href=/news/students/safety class=
+      A href=/news/diversity class=
+      A href=/news/diversity/race-ethnicity class=
+      A href=/news/diversity/sex-gender class=
+      A href=/news/diversity/socioeconomics class=
+      A href=/news/diversity/religion class=
+      A href=/news/diversity/disability class=
+      A href=/news/diversity/age class=
+      A href=/news/admissions class=
+      A href=/news/admissions/traditional-age class=
+      A href=/news/admissions/adult-post-traditional class=
+      A href=/news/admissions/transfer class=
+      A href=/news/admissions/graduate class=
+      A href=/news/tech-innovation class=
+      A href=/news/tech-innovation/teaching-learning class=
+      A href=/news/tech-innovation/artificial-intelligence class=
+      A href=/news/tech-innovation/digital-publishing class=
+      A href=/news/tech-innovation/data-analytics class=
+      A href=/news/tech-innovation/libraries class=
+      A href=/news/tech-innovation/administrative-tech class=
+      A href=/news/tech-innovation/alternative-credentials class=
+      A href=/news/business class=
+      A href=/news/business/financial-health class=
+      A href=/news/business/cost-cutting class=
+      A href=/news/business/revenue-strategies class=
+      A href=/news/business/academic-programs class=
+      A href=/news/business/physical-campuses class=
+      A href=/news/business/mergers-collaboration class=
+      A href=/news/business/fundraising class=
+      A href=/news/institutions class=
+      A href=/news/institutions/research-universities class=
+      A href=/news/institutions/regional-public-universities class=
+      A href=/news/institutions/community-colleges class=
+      A href=/news/institutions/private-nonprofit-colleges class=
+      A href=/news/institutions/minority-serving-institutions class=
+      A href=/news/institutions/religious-colleges class=
+      A href=/news/institutions/womens-colleges class=
+      A href=/news/institutions/specialized-colleges class=
+      A href=/news/institutions/profit-colleges class=
+      A href=/news/governance class=
+      A href=/news/governance/executive-leadership class=
+      A href=/news/governance/trustees-regents class=
+      A href=/news/governance/state-oversight class=
+      A href=/news/governance/accreditation class=
+      A href=/news/government class=
+      A href=/news/government/politics-elections class=
+      A href=/news/government/courts class=
+      A href=/news/government/student-aid-policy class=
+      A href=/news/government/science-research-policy class=
+      A href=/news/government/state-policy class=
+      A href=/news/government/colleges-localities class=
+      A href=/news/workplace class=
+      A href=/news/workplace/employee-satisfaction class=
+      A href=/news/workplace/remote-flexible-work class=
+      A href=/news/workplace/staff-issues class=
+      A href=/news/global class=
+      A href=/news/global/study-abroad class=
+      A href=/news/global/international-students-us class=
+      A href=/news/global/us-colleges-world class=
+          >News Faculty Toggle Faculty submenu Contingent Faculty Curriculum Teaching Learning & Assessment Diversity & Equity Career Develop
+      A href=/opinion class=menu-label
+      A href=/opinion/views class=
+      A href=/opinion/views/intellectual-affairs class=
+      A href=/opinion/career-advice class=
+      A href=/opinion/career-advice/seeking-faculty-job class=
+      A href=/opinion/career-advice/advancing-faculty class=
+      A href=/opinion/career-advice/teaching class=
+      A href=/opinion/career-advice/seeking-administrative-job class=
+      A href=/opinion/career-advice/advancing-administrator class=
+      A href=/opinion/career-advice/diversity class=
+      A href=/opinion/columns class=
+      A href=/opinion/columns/academic-worker class=
+      A href=/opinion/columns/beyond-transfer class=
+      A href=/opinion/columns/call-action class=
+      A href=/opinion/columns/confessions-community-college-dean class=
+      A href=/opinion/columns/debatable-ideas class=
+      A href=/opinion/columns/echoes-quad class=
+      A href=/opinion/columns/editors-note class=
+      A href=/opinion/columns/everything-is-fine class=
+      A href=/opinion/columns/just-visiting class=
+      A href=/opinion/columns/leadership-higher-education class=
+      A href=/opinion/columns/learning-innovation class=
+      A href=/opinion/columns/online-trending-now class=
+      A href=/opinion/columns/the-public-scholar class=
+      A href=/opinion/columns/resident-scholar class=
+      A href=/opinion/columns/small-world class=
+      A href=/opinion/columns/tough-love class=
+      A href=/opinion/letters class=
+      A href=/news/student-success class=
+      A href=/collections/student-voice/2025 class=
+      A href=/news/student-success/academic-life class=
+      A href=/news/student-success/health-wellness class=
+      A href=/news/student-success/college-experience class=
+      A href=/news/student-success/life-after-college class=
+      A href=/podcasts class=
+      A href=/podcasts/the-key class=
+      A href=/podcasts/academic-minute class=
+      A href=/shows/campus class=
+      A href=/shows/ihe-connect class=
+      A href=/podcasts/The-Pulse class=
+      A href=/podcasts/University-Innovation-Alliance class=
+      A href=/reports class=
+      A href=/events class=
+      A href=/news/quick-takes class=
+          >Opinion Views Toggle Views submenu Intellectual Affairs Career Advice Toggle Career Advice submenu Seeking a Faculty Job Advancing
+      A href=https://solutions.insidehighered.com/institutional-subscription-library class=
+      A href=https://solutions.insidehighered.com/marketing-solutions class=
+      A href=https://solutions.insidehighered.com/consultancy class=
+      A href=https://solutions.insidehighered.com/data-insights class=
+      A href=https://recruiters.insidehighered.com/ class=
+      A href=https://solutions.insidehighered.com/upcoming-events class=
+      A href=https://solutions.insidehighered.com/campus class=
+      A href=https://recruiters.insidehighered.com class=
+      A href=https://www.timeshighereducation.com/campus class=arrow-up-45
+      A href=/about class=
+      A href=/form/contact class=
+          >Solutions Institutional Subscriptions Advertising & Marketing Consulting Services Data & Insights Hiring & Jobs Event Partnerships
+          >Menu
+A href=/news/deep-dives class=
+    >Deep Dives More
+A href=https://solutions.insidehighered.com/branding class=
+    >Advertisement
+    >googletag.cmd.push(function() { googletag.display('js-dfp-tag-section_topic_billboard'); });
+H1 [start]
+    >Deep Dives
+    >In Deep Dives, Inside Higher Ed explores the forces reshaping higher education with nuance and rigor. These investigations examine
+    >In Deep Dives, Inside Higher Ed explores the forces reshaping higher education with nuance and rigor. These investigations examine
+main id= class=md:flex-1
+  A href= class=
+      >Filter & Sort Filter Article
+      >Podcast
+      >Report
+      >SORT BY DATE
+      >Authored on
+      >Order
+      >Ascending
+      >Descending
+  A href=/news/business/mergers-collaboration/2026/12/02/are-there-too-many-colleges class=
+  IMG 305x203 src=/sites/default/files/styles/image_205_x_203/public/2026-12/Empty_Classroom_Orange_Gray_GettyImages-2 alt=A color-blocked lecture hall viewed from behind the podium s
+  A href=/news/business class=
+  A href=/news/business/mergers-collaboration class=
+      >Business Mergers & Collaboration
+  H2 [start]
+  A href=/news/business/mergers-collaboration/2026/12/02/are-there-too-many-colleges class=
+      >Are There Too Many Colleges?
+      >As pressures on institutions mount, some won’t survive. But whether there are too many, or too few of the right kinds of colleges,
+  A href=/news/faculty/2026/11/24/whats-really-fueling-higher-eds-ai-witch-hunt class=
+  IMG 305x203 src=/sites/default/files/styles/image_205_x_203/public/2026-11/Good_Bad_AI_Influence_2.jpg?itok=iaPJbHKh alt=A photo illustration of a college professor with a good robo
+  A href=/news/faculty class=
+      >Faculty
+  H2 [start]
+  A href=/news/faculty/2026/11/24/whats-really-fueling-higher-eds-ai-witch-hunt class=
+      >What’s Really Fueling Higher Ed’s AI ‘Witch Hunt’?
+      >For decades, academe has used written work to measure a scholar’s intellectual depth and originality. But now that machines can mi
+  A href=/news/student-success/academic-life/2026/11/17/ai-changing-college-old-challenge class=
+  IMG 305x203 src=/sites/default/files/styles/image_205_x_203/public/2026-11/Student_Library_Laptop_GettyImages-218787 alt=A color blocked image of a student, in orange, on a laptop i
+  A href=/news/student-success class=
+  A href=/news/student-success/academic-life class=
+      >Student Success Academic Life
+  H2 [start]
+  A href=/news/student-success/academic-life/2026/11/17/ai-changing-college-old-challenge class=
+      >As AI Changes How Students Approach College, Old Challenges Persist
+      >The student experience is in transition, but unmet financial needs and mental health continue to limit students’ success, accordin
+  A href=/news/student-success/academic-life/2026/11/12/priority-student-success-challeng class=
+  IMG 305x203 src=/sites/default/files/styles/image_205_x_203/public/2026-11/College_and_University_Student_Success_Ad alt=A photo illustration collage featuring the cover of the Insi
+  A href=/news/student-success class=
+  A href=/news/student-success/academic-life class=
+      >Student Success Academic Life
+  H2 [start]
+  A href=/news/student-success/academic-life/2026/11/12/priority-student-success-challeng class=
+      >Student Success Is the Priority. Capacity Is the Challenge.
+      >Our new survey finds that student success leaders are more confident in the undergraduate education their institution provides tha
+  A href=/news/institutions/minority-serving-institutions/2026/11/09/big-business-hbcu-ho class=
+  IMG 305x203 src=/sites/default/files/styles/image_205_x_203/public/2026-11/Homecoming_Feature_two_image.png?itok=OX3 alt=Two images are stacked vertically, one from Clark Atlanta Un
+  A href=/news/institutions class=
+  A href=/news/institutions/minority-serving-institutions class=
+      >Institutions Minority-Serving Institutions
+  H2 [start]
+  A href=/news/institutions/minority-serving-institutions/2026/11/09/big-business-hbcu-ho class=
+      >The Big Business of HBCU Homecomings
+      >Historically Black colleges and universities spend millions putting on weeklong homecoming celebrations each year, fostering conne
+  A href=/news/faculty/academic-freedom/2026/11/02/faculty-report-self-censoring-dei-poli class=
+  IMG 305x203 src=/sites/default/files/styles/image_205_x_203/public/2026-10/Faculty_Survey_2026.png?itok=xvzR38hr alt=A photo illustration featuring a feuding blue donkey and red
+  A href=/news/faculty class=
+  A href=/news/faculty/academic-freedom class=
+      >Faculty Academic Freedom
+  H2 [start]
+  A href=/news/faculty/academic-freedom/2026/11/02/faculty-report-self-censoring-dei-poli class=
+      >Ahead of Midterms, Faculty Report Self-Censoring on DEI, Politics
+      >Also in Inside Higher Ed’s latest faculty survey, professors report that AI has eroded their confidence in the authenticity of stu
+  A href=/index%2Ephp/news/institutions/specialized-colleges/2026/10/23/5-things-know-abo class=
+  IMG 305x203 src=/sites/default/files/styles/image_205_x_203/public/2026-10/Berea_College_DSC00096_edit.jpg?itok=UyRh alt=Berea College health-care students standing around a hospita
+  A href=/index%2Ephp/news/institutions class=
+  A href=/index%2Ephp/news/institutions/specialized-colleges class=
+      >Institutions Specialized Colleges
+  H2 [start]
+  A href=/index%2Ephp/news/institutions/specialized-colleges/2026/10/23/5-things-know-abo class=
+      >5 Things to Know About Work Colleges
+      >Inside Higher Ed’s recent two-part series on work colleges revealed what a select group of institutions can teach the rest of the 
+  A href=/news/institutions/specialized-colleges/2026/10/20/why-work-colleges-remain-rare class=
+  IMG 305x203 src=/sites/default/files/styles/image_205_x_203/public/2026-10/College_of_the_Ozarks_farm.jpg?itok=5giGX alt=A College of the Ozarks student wearing rubber boots bottle 
+  A href=/news/institutions class=
+  A href=/news/institutions/specialized-colleges class=
+      >Institutions Specialized Colleges
+  H2 [start]
+  A href=/news/institutions/specialized-colleges/2026/10/20/why-work-colleges-remain-rare class=
+      >Why Work Colleges Remain Rare
+      >The institutions are known for giving students hands-on experience with a tuition break for their labor. But high costs and comple
+  nav id= class=pager
+    H2 [start]
+        >Pagination
+    A href=?page=0 class=
+        >Current page 1
+    A href=?page=1 class=
+        >Page 2
+    A href=?page=2 class=
+        >Page 3
+    A href=?page=3 class=
+        >Page 4
+    A href=?page=4 class=
+        >Page 5
+    A href=?page=5 class=
+    A href=?page=1 class=
+        >Next page Next
+  nav id= class=pager pager-mobile
+    H2 [start]
+        >Pagination
+    A href=javascript:void(0); class=disabled
+        >Previous page Previous
+    A href=?page=1 class=
+        >Next page Next
+aside id= class=md:w-5/12 aside-secondary
+  A href=https://solutions.insidehighered.com/branding class=
+      >Advertisement
+      >googletag.cmd.push(function() { googletag.display('js-dfp-tag-section_topic_sidebar_top'); });
+  H4 [start]
+  A href=/form/newsletter class=button button--primary
+      >Sign up for NewslettersSubscribe for free to Inside Higher Ed’s newsletters, featuring the latest news, opinion and great new care
+  A href=https://solutions.insidehighered.com/branding class=
+      >Advertisement
+      >googletag.cmd.push(function() { googletag.display('js-dfp-tag-section_topic_sidebar_bottom'); });
+footer id=footer class=full-bleed bg-black text-white
+  H2 [start]
+  A href=/form/contact class=
+  A href=/about class=
+  A href=/work-us class=
+  A href=/our-history class=
+  A href=/team class=
+  A href=/marketing-solutions class=
+  A href=/subscription class=
+  A href=https://careers.insidehighered.com/ class=
+  A href=https://recruiters.insidehighered.com/ class=
+      >Company Contact Us About Us Work with Us History Meet the Team Advertise Subscriptions Find a Job Post a Job
+  H2 [start]
+  A href=/rights-and-permissions class=
+  A href=/privacy class=
+  A href=/terms-of-service class=
+  A href=/form/data-sharing-opt-out class=
+      >Legal Rights & Permissions Privacy Terms of Service Do Not Sell or Share My Personal Information
+  H2 [start]
+      >Newsletter Create a free account and get higher ed's most essential news, analysis, and career advice delivered to your inbox. Sig
+  A href=https://www.facebook.com/pages/Inside-Higher-Ed/22711416526 class=
+  A href=https://twitter.com/insidehighered/ class=
+  A href=https://www.instagram.com/insidehighered/ class=
+  A href=https://www.linkedin.com/company/inside-higher-ed/ class=
+      >Copyright © 2026 Inside Higher Ed All rights reserved.
+header id= class=modal__header
+  H2 [start]
+    >Email Settings
+    >Save Preferences
+    >Log in to manage your newsletter preferences. Log In Create Account
+A href=/ihe-insider class=cursor-pointer
+A href=/my-account class=cursor-pointer
+A href=/subscription class=insider-subscription-button insider-membership-but
+A href=https://careers.insidehighered.com class=arrow-up-45
+A href=/news class=menu-label
+A href=/news/faculty class=
+A href=/news/faculty/contingent-faculty class=
+A href=/news/faculty/curriculum class=
+A href=/news/faculty/teaching class=
+A href=/news/faculty/learning-assessment class=
+A href=/news/faculty/diversity-equity class=
+A href=/news/faculty/career-development class=
+A href=/news/faculty/tenure class=
+A href=/news/faculty/retirement class=
+A href=/news/faculty/labor-unionization class=
+A href=/news/faculty/shared-governance class=
+A href=/news/faculty/academic-freedom class=
+A href=/news/faculty/research class=
+A href=/news/faculty/books-publishing class=
+A href=/news/students class=
+A href=/news/students/academics class=
+A href=/news/students/graduate-students-and-postdocs class=
+A href=/news/students/retention class=
+A href=/news/students/financial-aid class=
+A href=/news/students/careers class=
+A href=/news/students/residential-life class=
+A href=/news/students/athletics class=
+A href=/news/students/free-speech class=
+A href=/news/students/physical-mental-health class=
+A href=/news/students/safety class=
+A href=/news/diversity class=
+A href=/news/diversity/race-ethnicity class=
+A href=/news/diversity/sex-gender class=
+A href=/news/diversity/socioeconomics class=
+A href=/news/diversity/religion class=
+A href=/news/diversity/disability class=
+A href=/news/diversity/age class=
+A href=/news/admissions class=
+A href=/news/admissions/traditional-age class=
+A href=/news/admissions/adult-post-traditional class=
+A href=/news/admissions/transfer class=
+A href=/news/admissions/graduate class=
+A href=/news/tech-innovation class=
+A href=/news/tech-innovation/teaching-learning class=
+A href=/news/tech-innovation/artificial-intelligence class=
+A href=/news/tech-innovation/digital-publishing class=
+A href=/news/tech-innovation/data-analytics class=
+A href=/news/tech-innovation/libraries class=
+A href=/news/tech-innovation/administrative-tech class=
+A href=/news/tech-innovation/alternative-credentials class=
+A href=/news/business class=
+A href=/news/business/financial-health class=
+A href=/news/business/cost-cutting class=
+A href=/news/business/revenue-strategies class=
+A href=/news/business/academic-programs class=
+A href=/news/business/physical-campuses class=
+A href=/news/business/mergers-collaboration class=
+A href=/news/business/fundraising class=
+A href=/news/institutions class=
+A href=/news/institutions/research-universities class=
+A href=/news/institutions/regional-public-universities class=
+A href=/news/institutions/community-colleges class=
+A href=/news/institutions/private-nonprofit-colleges class=
+A href=/news/institutions/minority-serving-institutions class=
+A href=/news/institutions/religious-colleges class=
+A href=/news/institutions/womens-colleges class=
+A href=/news/institutions/specialized-colleges class=
+A href=/news/institutions/profit-colleges class=
+A href=/news/governance class=
+A href=/news/governance/executive-leadership class=
+A href=/news/governance/trustees-regents class=
+A href=/news/governance/state-oversight class=
+A href=/news/governance/accreditation class=
+A href=/news/government class=
+A href=/news/government/politics-elections class=
+A href=/news/government/courts class=
+A href=/news/government/student-aid-policy class=
+A href=/news/government/science-research-policy class=
+A href=/news/government/state-policy class=
+A href=/news/government/colleges-localities class=
+A href=/news/workplace class=
+A href=/news/workplace/employee-satisfaction class=
+A href=/news/workplace/remote-flexible-work class=
+A href=/news/workplace/staff-issues class=
+A href=/news/global class=
+A href=/news/global/study-abroad class=
+A href=/news/global/international-students-us class=
+A href=/news/global/us-colleges-world class=
+A href=/opinion class=menu-label
+A href=/opinion class=
+A href=/opinion/views class=
+A href=/opinion/views/intellectual-affairs class=
+A href=/opinion/career-advice class=
+A href=/opinion/career-advice/seeking-faculty-job class=
+A href=/opinion/career-advice/advancing-faculty class=
+A href=/opinion/career-advice/teaching class=
+A href=/opinion/career-advice/seeking-administrative-job class=
+A href=/opinion/career-advice/advancing-administrator class=
+A href=/opinion/career-advice/diversity class=
+A href=/opinion/columns class=
+A href=/opinion/columns/academic-worker class=
+A href=/opinion/columns/beyond-transfer class=
+A href=/opinion/columns/call-action class=
+A href=/opinion/columns/confessions-community-college-dean class=
+A href=/opinion/columns/debatable-ideas class=
+A href=/opinion/columns/echoes-quad class=
+A href=/opinion/columns/editors-note class=
+A href=/opinion/columns/everything-is-fine class=
+A href=/opinion/columns/just-visiting class=
+A href=/opinion/columns/leadership-higher-education class=
+A href=/opinion/columns/learning-innovation class=
+A href=/opinion/columns/online-trending-now class=
+A href=/opinion/columns/the-public-scholar class=
+A href=/opinion/columns/resident-scholar class=
+A href=/opinion/columns/small-world class=
+A href=/opinion/columns/tough-love class=
+A href=/opinion/letters class=
+A href=/news/student-success class=
+A href=/collections/student-voice/2025 class=
+A href=/news/student-success/academic-life class=
+A href=/news/student-success/health-wellness class=
+A href=/news/student-success/college-experience class=
+A href=/news/student-success/life-after-college class=
+A href=/podcasts class=
+A href=/podcasts/the-key class=
+A href=/podcasts/academic-minute class=
+A href=/shows/campus class=
+A href=/shows/ihe-connect class=
+A href=/podcasts/The-Pulse class=
+A href=/podcasts/University-Innovation-Alliance class=
+A href=/reports class=
+A href=/events class=
+A href=/news/quick-takes class=
+A href=https://solutions.insidehighered.com/institutional-subscription-library class=
+A href=https://solutions.insidehighered.com/marketing-solutions class=
+A href=https://solutions.insidehighered.com/consultancy class=
+A href=https://solutions.insidehighered.com/data-insights class=
+A href=https://recruiters.insidehighered.com/ class=
+A href=https://solutions.insidehighered.com/upcoming-events class=
+A href=https://solutions.insidehighered.com/campus class=
+A href=https://recruiters.insidehighered.com class=
+A href=https://www.timeshighereducation.com/campus class=arrow-up-45
+A href=/about class=
+A href=/form/contact class=
+    >Menu Insider Dashboard My Account Subscribe Find a Job News Faculty Contingent Faculty Curriculum Teaching Learning & Assessment D
+DONE

@@ -1,0 +1,188 @@
+{
+ "cards": [
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/university-of-wisconsin-gettyimages-2260220318-edit-image_205_x_203.jpg?itok=1i6aMzUi",
+    "width": 305,
+    "height": 203,
+    "alt": "Bascom Hall on the campus of University of Wisconsin in Madison, Wisconsin. There is a large banner with Bucky the Badger hanging behind the columns."
+   },
+   "tags": [
+    {
+     "label": "Faculty",
+     "href": "https://www.insidehighered.com/news/faculty"
+    },
+    {
+     "label": "Curriculum",
+     "href": "https://www.insidehighered.com/news/faculty/curriculum"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/faculty/curriculum/2026/12/07/faculty-push-back-against-wisconsin-transfer-policy",
+   "title": "Faculty Push Back Against Wisconsin Transfer Policy",
+   "lead": "Universities of Wisconsin professors continue to worry that new standardized general education requirements are overly broad and may create unintended challenges for students."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/yale-prediction-markets-image_205_x_203.jpg?itok=XJWcBt-d",
+    "width": 305,
+    "height": 203,
+    "alt": "A photo illustration of a betting market green and black line graph outlining Yale University buildings in the New Haven skyline."
+   },
+   "tags": [
+    {
+     "label": "Governance",
+     "href": "https://www.insidehighered.com/index%2Ephp/news/governance"
+    },
+    {
+     "label": "State Oversight",
+     "href": "https://www.insidehighered.com/index%2Ephp/news/governance/state-oversight"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/index%2Ephp/news/governance/state-oversight/2026/12/04/connecticut-warns-yale-over-prediction-markets",
+   "title": "Connecticut Warns Yale Over Prediction Markets",
+   "lead": "As Connecticut clashes with prediction markets, the state attorney general has called on Yale to disclose and divest from such holdings in any company, amplifying student demands."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/wikimedia-commons-dillard-university-edit-image_205_x_203.jpg?itok=qkKqtpsY",
+    "width": 305,
+    "height": 203,
+    "alt": "Dillard University in New Orleans."
+   },
+   "tags": [
+    {
+     "label": "Quick Takes",
+     "href": "https://www.insidehighered.com/news/quick-takes"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/quick-takes/2026/12/01/dillard-president-leaves-post-abruptly",
+   "title": "Dillard President Leaves Post Abruptly"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/college-president-robes-gettyimages-144957810-edit-image_205_x_203.jpg?itok=17wU0bP5",
+    "width": 305,
+    "height": 203,
+    "alt": "The president of a university holding the next student's diploma."
+   },
+   "tags": [
+    {
+     "label": "Quick Takes",
+     "href": "https://www.insidehighered.com/news/quick-takes"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/quick-takes/2026/12/01/new-presidents-uw-madison-purdue-louisiana-tech-and-more",
+   "title": "New Presidents: Purdue, Yavapai, UW Madison, Louisiana Tech, UMass Boston and More"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/jonathan-kreiss-tomkins-gettyimages-2304485587-edit-image_205_x_203.jpg?itok=mUShPOv1",
+    "width": 305,
+    "height": 203,
+    "alt": "Alaska Democratic Gov.-elect Jonathan Kreiss-Tomkins speaks during the What's Next summit at Mission Ballroom on Nov. 13, 2026, in Denver."
+   },
+   "tags": [
+    {
+     "label": "Government",
+     "href": "https://www.insidehighered.com/news/government"
+    },
+    {
+     "label": "Politics & Elections",
+     "href": "https://www.insidehighered.com/news/government/politics-elections"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/government/politics-elections/2026/12/01/college-founder-alaska-governor",
+   "title": "From College Founder to Alaska Governor",
+   "lead": "Alaska Gov.-elect Jonathan Kreiss-Tomkins dropped out of Yale to run for office and later launched a college. Now he’ll set higher education and other policy priorities."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/usc-michigan-football-gettyimages-2240862044-edit-image_205_x_203.jpg?itok=s22x2SZe",
+    "width": 305,
+    "height": 203,
+    "alt": "USC Trojans offense at the line of scrimmage before an extra point attempt during the game against Michigan Wolverines at Los Angeles Memorial Coliseum on Oct. 11, 2025, in Los Angeles"
+   },
+   "tags": [
+    {
+     "label": "Quick Takes",
+     "href": "https://www.insidehighered.com/news/quick-takes"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/quick-takes/2026/11/30/michigan-ad-candidates-lawyer-calls-presidents-removal",
+   "title": "Lawyer for Michigan AD Candidate Calls for President’s Removal"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/ripping-paper-contract-mott-cc-image_205_x_203.jpg?itok=5RD9IztH",
+    "width": 305,
+    "height": 203,
+    "alt": "A photo illustration of a person ripping up a contract in the foreground and the Mott Community College logo in the background."
+   },
+   "tags": [
+    {
+     "label": "Governance",
+     "href": "https://www.insidehighered.com/news/governance"
+    },
+    {
+     "label": "Executive Leadership",
+     "href": "https://www.insidehighered.com/news/governance/executive-leadership"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/governance/executive-leadership/2026/11/25/mott-community-college-removes-president",
+   "title": "Mott Community College Removes President",
+   "lead": "Trustees at the Michigan college abruptly removed President Shaunda Richardson-Snell with no public explanation."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/blog-logo-just-20explain-20it-20to-20me-0-image_205_x_203.png?itok=uwzfBhky",
+    "width": 305,
+    "height": 203,
+    "alt": "An ivy covered building overlaid with a post-it note with text that reads Just Explain it to Me"
+   },
+   "tags": [
+    {
+     "label": "Columns",
+     "href": "https://www.insidehighered.com/index%2Ephp/opinion/columns"
+    },
+    {
+     "label": "Just Explain It to Me!",
+     "href": "https://www.insidehighered.com/index%2Ephp/opinion/columns/just-explain-it-me"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/index%2Ephp/opinion/columns/just-explain-it-me/2026/11/25/part-1-who-counts-citizen-university-polity",
+   "title": "Part 1: Who Counts as a Citizen in the University Polity?",
+   "lead": "By making complaints, a victim becomes a threat to the institution’s viability and the political systems that support it. It becomes a matter of who counts as a political citizen in support of the institution and who can be sacrificed to keep it intact.",
+   "byline": "By Kathy Johnson Bowles"
+  }
+ ],
+ "pager": [
+  {
+   "label": "Current page 1",
+   "href": "https://www.insidehighered.com?page=0"
+  },
+  {
+   "label": "Page 2",
+   "href": "https://www.insidehighered.com?page=1"
+  },
+  {
+   "label": "Page 3",
+   "href": "https://www.insidehighered.com?page=2"
+  },
+  {
+   "label": "Page 4",
+   "href": "https://www.insidehighered.com?page=3"
+  },
+  {
+   "label": "Page 5",
+   "href": "https://www.insidehighered.com?page=4"
+  },
+  {
+   "label": "409",
+   "href": "https://www.insidehighered.com?page=409"
+  },
+  {
+   "label": "Next page Next",
+   "href": "https://www.insidehighered.com?page=1"
+  }
+ ]
+}

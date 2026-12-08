@@ -1,0 +1,210 @@
+{
+ "cards": [
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/blog-logo-confessions-20of-20a-20community-20college-20dean-image_205_x_203.png?itok=dRd_q-Xf",
+    "width": 305,
+    "height": 203,
+    "alt": "Logo of Confessions of a Community College Dean"
+   },
+   "tags": [
+    {
+     "label": "Columns",
+     "href": "https://www.insidehighered.com/opinion/columns"
+    },
+    {
+     "label": "Confessions of a Community College Dean",
+     "href": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/07/beyond-transactional",
+   "title": "Beyond the Transactional",
+   "lead": "Do you believe in your work?",
+   "byline": "By Matt Reed"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/tough-love-logo-image_205_x_203.jpg?itok=UGChOrpN",
+    "width": 305,
+    "height": 203,
+    "alt": "Tough Love, graphic of a mortarboard and diploma above a heart"
+   },
+   "tags": [
+    {
+     "label": "Columns",
+     "href": "https://www.insidehighered.com/opinion/columns"
+    },
+    {
+     "label": "Tough Love",
+     "href": "https://www.insidehighered.com/opinion/columns/tough-love"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/columns/tough-love/2026/12/07/few-thoughts-sale-chronicle-column",
+   "title": "End of an Era",
+   "lead": "The sale of The Chronicle of Higher Education ends 60 years of independent publishing. Give it a minute before declaring the end of the world.",
+   "byline": "By Doug Lederman"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/icon-landscape-black-image_205_x_203.jpg?itok=dGf9bOgC",
+    "width": 305,
+    "height": 203,
+    "alt": "Resident Scholar logo"
+   },
+   "tags": [
+    {
+     "label": "Columns",
+     "href": "https://www.insidehighered.com/opinion/columns"
+    },
+    {
+     "label": "Resident Scholar",
+     "href": "https://www.insidehighered.com/opinion/columns/resident-scholar"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/columns/resident-scholar/2026/12/07/slept-my-way-top",
+   "title": "Slept My Way to the Top",
+   "lead": "I sleep nine hours most nights, take 90-minute naps and mostly chill on weekends. How do I get anything done?",
+   "byline": "By Shaun Harper"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/book-seen-but-not-heard-image_205_x_203.jpg?itok=WnSGxe7L",
+    "width": 305,
+    "height": 203,
+    "alt": "Cover of “Seen but Not Heard: What Medical Records Don’t Tell Us About Women’s Lives” by Jennifer M. Silva and Annemarie G. Hirsch."
+   },
+   "tags": [
+    {
+     "label": "Columns",
+     "href": "https://www.insidehighered.com/opinion/columns"
+    },
+    {
+     "label": "Confessions of a Community College Dean",
+     "href": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/04/seen-not-heard-review",
+   "title": "‘Seen but Not Heard’: A Review",
+   "lead": "Bracing, sometimes depressing and utterly necessary.",
+   "byline": "By Matt Reed"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/the-academic-worker-logo-05-image_205_x_203.jpg?itok=4kSy2Bsx",
+    "width": 305,
+    "height": 203,
+    "alt": "The Academic Worker logo"
+   },
+   "tags": [
+    {
+     "label": "Columns",
+     "href": "https://www.insidehighered.com/opinion/columns"
+    },
+    {
+     "label": "The Academic Worker",
+     "href": "https://www.insidehighered.com/opinion/columns/academic-worker"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/columns/academic-worker/2026/12/04/read-your-institutions-ip-policy-twice",
+   "title": "Read Your Institution’s IP Policy. Twice.",
+   "lead": "University faculty often assume they own their own scholarly work. Here’s what to consider.",
+   "byline": "By Deepa Das Acevedo"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/editors-note-03-image_205_x_203.jpg?itok=65KjQukv",
+    "width": 305,
+    "height": 203,
+    "alt": "Post-it note with \"Editor's Note\" written on it."
+   },
+   "tags": [
+    {
+     "label": "Columns",
+     "href": "https://www.insidehighered.com/opinion/columns"
+    },
+    {
+     "label": "Editor’s Note",
+     "href": "https://www.insidehighered.com/opinion/columns/editors-note"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/03/what-next-shrinking-sector",
+   "title": "What Next for a Shrinking Sector?",
+   "lead": "Accepting early that change must happen could spell life or death for a college.",
+   "byline": "By Sara Custer"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/blog-logo-beyond-20transfer-image_205_x_203.png?itok=Zz9iS1bD",
+    "width": 305,
+    "height": 203,
+    "alt": "Logo of Beyond Transfer"
+   },
+   "tags": [
+    {
+     "label": "Columns",
+     "href": "https://www.insidehighered.com/index%2Ephp/opinion/columns"
+    },
+    {
+     "label": "Beyond Transfer",
+     "href": "https://www.insidehighered.com/index%2Ephp/opinion/columns/beyond-transfer"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/index%2Ephp/opinion/columns/beyond-transfer/2026/12/03/accreditors-can-do-more-enforce-new-regulations",
+   "title": "Accreditors Can Help Solve the Transfer Credit Problem",
+   "lead": "Accreditors can do more than enforce the new regulations.",
+   "byline": "By Mac Powell"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/blog-logo-learning-20innovation-0-image_205_x_203.png?itok=zLhOPYYc",
+    "width": 305,
+    "height": 203,
+    "alt": "Logo of Learning Innovation"
+   },
+   "tags": [
+    {
+     "label": "Columns",
+     "href": "https://www.insidehighered.com/opinion/columns"
+    },
+    {
+     "label": "Learning Innovation",
+     "href": "https://www.insidehighered.com/opinion/columns/learning-innovation"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/columns/learning-innovation/2026/12/03/3-questions-stephanie-khurana-ceo-axim-collaborative",
+   "title": "3 Questions for Stephanie Khurana, CEO of Axim Collaborative",
+   "lead": "A conversation on origins, current work and big challenges.",
+   "byline": "By Joshua Kim"
+  }
+ ],
+ "pager": [
+  {
+   "label": "Current page 1",
+   "href": "https://www.insidehighered.com?page=0"
+  },
+  {
+   "label": "Page 2",
+   "href": "https://www.insidehighered.com?page=1"
+  },
+  {
+   "label": "Page 3",
+   "href": "https://www.insidehighered.com?page=2"
+  },
+  {
+   "label": "Page 4",
+   "href": "https://www.insidehighered.com?page=3"
+  },
+  {
+   "label": "Page 5",
+   "href": "https://www.insidehighered.com?page=4"
+  },
+  {
+   "label": "2342",
+   "href": "https://www.insidehighered.com?page=2342"
+  },
+  {
+   "label": "Next page Next",
+   "href": "https://www.insidehighered.com?page=1"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "cards": [
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/snhu-book-business-of-hope-image_205_x_203.jpg?itok=s7pr_frn",
+    "width": 305,
+    "height": 203,
+    "alt": "Cover of the book “The Business of Hope: How SNHU Disrupted Higher Ed and Democratized Online Learning” by Margaret Moffett over a shot of the Southern New Hampshire University campus."
+   },
+   "tags": [
+    {
+     "label": "Tech & Innovation",
+     "href": "https://www.insidehighered.com/news/tech-innovation"
+    },
+    {
+     "label": "Teaching & Learning",
+     "href": "https://www.insidehighered.com/news/tech-innovation/teaching-learning"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/tech-innovation/teaching-learning/2026/12/07/how-nimble-snhu-disrupted-higher-ed",
+   "title": "How ‘Nimble’ SNHU Disrupted Higher Ed",
+   "lead": "Once a small college bound by its location, Southern New Hampshire University has grown into an online behemoth. We interviewed the author of a new book about how it happened."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/gettyimages-1322205512-image_205_x_203.jpg?itok=WBG6ltVF",
+    "width": 305,
+    "height": 203,
+    "alt": "A hooded figure with a hidden face stands in front of a background of digital code"
+   },
+   "tags": [
+    {
+     "label": "Tech & Innovation",
+     "href": "https://www.insidehighered.com/news/tech-innovation"
+    },
+    {
+     "label": "Artificial Intelligence",
+     "href": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/04/universities-urged-upgrade-cybersecurity",
+   "title": "Universities Urged to Upgrade Cybersecurity in Face of AI Threat",
+   "lead": "Education and research institutions seen as among the most vulnerable as advances in quantum computing render traditional defenses ineffective."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/gettyimages-474180144-image_205_x_203.jpg?itok=7lLUxKer",
+    "width": 305,
+    "height": 203,
+    "alt": "A dictionary entry for the word \"language.\""
+   },
+   "tags": [
+    {
+     "label": "Views",
+     "href": "https://www.insidehighered.com/opinion/views"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/views/2026/12/04/want-resist-ai-get-over-your-language-bias-opinion",
+   "title": "Want to Resist AI? Get Over Your Language Bias",
+   "lead": "The rise of LLMs forces us to ask, do we really value human voice like we say we do?",
+   "byline": "By Laura Aull"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/robot-ai-at-the-door-image_205_x_203.jpg?itok=LFQXGe2G",
+    "width": 305,
+    "height": 203,
+    "alt": "A photo illustration of a robot peering through the glass panel of a classroom door. "
+   },
+   "tags": [
+    {
+     "label": "Faculty",
+     "href": "https://www.insidehighered.com/index%2Ephp/news/faculty"
+    },
+    {
+     "label": "Teaching",
+     "href": "https://www.insidehighered.com/index%2Ephp/news/faculty/teaching"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/index%2Ephp/news/faculty/teaching/2026/12/03/unmanageable-workloads-push-faculty-toward-ai-use",
+   "title": "Unmanageable Workloads Push Faculty Toward AI Use, Report Finds",
+   "lead": "A new report from the American Association of University Professors highlights the ways faculty members use artificial intelligence, and the many reasons they don’t."
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/multiple-choice-test-padlock-image_205_x_203.jpg?itok=gXb7vz-3",
+    "width": 305,
+    "height": 203,
+    "alt": "A photo illustration of a pencil hovering over a multiple choice test answer sheet with the bubbles filled in to resemble an open padlock."
+   },
+   "tags": [
+    {
+     "label": "Quick Takes",
+     "href": "https://www.insidehighered.com/news/quick-takes"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline",
+   "title": "College Board Hack Delays Early Applicants and Impacts SAT Takers"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/blog-call-20to-20action-image_205_x_203.png?itok=c6SZpKnR",
+    "width": 305,
+    "height": 203,
+    "alt": "A graphic drawing of a building with a graduation cap at the top on a black background above the words \"Call to Action\" in white characters"
+   },
+   "tags": [
+    {
+     "label": "Columns",
+     "href": "https://www.insidehighered.com/opinion/columns"
+    },
+    {
+     "label": "Call to Action",
+     "href": "https://www.insidehighered.com/opinion/columns/call-action"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/columns/call-action/2026/12/02/invisible-short-list-how-ai-shapes-college-search",
+   "title": "The Invisible Short List",
+   "lead": "The first cut in college search now happens inside an AI engine, and most enrollment marketing teams never know it happened.",
+   "byline": "By Mallory Willsea"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/gettyimages-2226083572-image_205_x_203.jpg?itok=JN6Abtx3",
+    "width": 305,
+    "height": 203,
+    "alt": "An over-the-shoulder photo of a woman using an AI program on her phone."
+   },
+   "tags": [
+    {
+     "label": "Views",
+     "href": "https://www.insidehighered.com/opinion/views"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/opinion/views/2026/12/01/what-your-students-arent-telling-you-about-ai-opinion",
+   "title": "What Your Students Aren’t Telling You About AI",
+   "lead": "Whatever their views on artificial intelligence, students typically keep their reasoning about when and how to use it to themselves.",
+   "byline": "By Ali Söken"
+  },
+  {
+   "image": {
+    "src": "/sites/insidehighered/images/pages/hacking-lock-image_205_x_203.jpg?itok=5tyGh7Ws",
+    "width": 305,
+    "height": 203,
+    "alt": "A photo illustration of an open padlock with ones and zeros making it up and a backdrop of computer code. "
+   },
+   "tags": [
+    {
+     "label": "Quick Takes",
+     "href": "https://www.insidehighered.com/news/quick-takes"
+    }
+   ],
+   "titleHref": "https://www.insidehighered.com/news/quick-takes/2026/11/30/college-board-investigates-ai-hack",
+   "title": "College Board Investigates AI Hack"
+  }
+ ],
+ "pager": [
+  {
+   "label": "Current page 1",
+   "href": "https://www.insidehighered.com?page=0"
+  },
+  {
+   "label": "Page 2",
+   "href": "https://www.insidehighered.com?page=1"
+  },
+  {
+   "label": "Page 3",
+   "href": "https://www.insidehighered.com?page=2"
+  },
+  {
+   "label": "Page 4",
+   "href": "https://www.insidehighered.com?page=3"
+  },
+  {
+   "label": "Page 5",
+   "href": "https://www.insidehighered.com?page=4"
+  },
+  {
+   "label": "460",
+   "href": "https://www.insidehighered.com?page=460"
+  },
+  {
+   "label": "Next page Next",
+   "href": "https://www.insidehighered.com?page=1"
+  }
+ ]
+}

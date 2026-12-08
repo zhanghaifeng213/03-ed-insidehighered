@@ -128,3 +128,169 @@
     @apply font-sans;
   }
 }
+
+/* ===== Inside Higher Ed clone =====
+   Source tokens: docs/research/insidehighered/page-brief.md */
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #333333;
+  font-size: 1rem;
+  line-height: 1.625rem;
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 1.125rem;
+    line-height: 2rem;
+  }
+}
+
+.font-arial {
+  font-family: Arial, sans-serif;
+}
+
+.font-georgia {
+  font-family: Georgia, serif;
+}
+
+/* Section heading: text chip riding over a full-width 2px rule */
+.ihe-heading-line2 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  font-size: 1.5rem;
+  line-height: 36px;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 24px;
+}
+
+.ihe-heading-line2 > span {
+  z-index: 10;
+  background-color: #ffffff;
+  padding-right: 12px;
+}
+
+.ihe-heading-line2::after {
+  content: "";
+  height: 2px;
+  background-color: #d9d9d9;
+  position: absolute;
+  right: 12px;
+  width: 100%;
+}
+
+.ihe-heading-line2--dark > span {
+  background-color: #333333;
+  color: #ffffff;
+}
+
+.ihe-heading-line2--dark::after {
+  background-color: #868686;
+}
+
+/* Footer-style heading: text followed by a short rule */
+.ihe-heading-line {
+  position: relative;
+  display: flex;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  font-size: 1.5rem;
+  line-height: 2.25rem;
+  font-weight: 600;
+}
+
+.ihe-heading-line::after {
+  content: "";
+  flex-grow: 1;
+  height: 2px;
+  background-color: #d9d9d9;
+  margin-left: 15px;
+  min-width: 40%;
+}
+
+/* Section/category tag links with the thin underline that fills orange on hover */
+.ihe-tag-link {
+  box-shadow: inset 0 -1.2px 0 #d9d9d9;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  line-height: 1.25rem;
+  color: #333333;
+  text-decoration-line: none;
+  transition: all 0.25s ease-in;
+}
+
+a.ihe-tag-link:hover {
+  background-color: #ee7523;
+  color: #ffffff;
+  padding-left: 5px;
+  padding-right: 5px;
+  box-shadow: none;
+}
+
+.ihe-tag-link--primary {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ihe-tag-link--secondary {
+  font-size: 0.75rem;
+}
+
+/* Column heading with orange left bar */
+.ihe-heading-leftbar {
+  border-left: 3.2px solid #ee7523;
+  padding-left: 12px;
+}
+
+/* Tag links flip to white inside dark sections
+   (source: .collection-teaser .article-section-tag a { color: #fff }) */
+.ihe-on-dark .ihe-tag-link {
+  color: #ffffff;
+}
+
+/* White rounded panel with the soft IHE shadow */
+.ihe-card-panel {
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 14px #d9d9d9;
+}
+
+/* Thumbnail carousel card */
+.ihe-card-thumbnail {
+  display: grid;
+  grid-template-columns: 1fr;
+  column-gap: 26px;
+  border-radius: 0.5rem;
+  padding: 40px 32px;
+  background-color: #ffffff;
+  color: #333333;
+  box-shadow: 0 4px 14px rgba(51, 51, 51, 0.2);
+}
+
+@media (min-width: 768px) {
+  .ihe-card-thumbnail {
+    grid-template-columns: 41.2% 58.8%;
+  }
+}
+
+.ihe-card-thumbnail--title {
+  margin-bottom: 0;
+  font-family: Arial, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+/* Hide scrollbars on snap carousels */
+.ihe-no-scrollbar {
+  scrollbar-width: none;
+}
+
+.ihe-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
